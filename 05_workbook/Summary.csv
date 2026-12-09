@@ -1,0 +1,13 @@
+Corrected noise model (variant A): old values beside new values,,,,
+"Variant A fixes only the measurement sd of the 0-1 indicator CPI-UGL-1.2 (proportion-scale binomial). Seed 20261207, 1,000 replications, scenarios A to E. Old values are the numbers printed in Auto_PAT_ICCAE18_EN.docx (current build); new values are measured on the variant A copy of build/simcity.py with the same seeds, so every difference is the noise model alone. UNCHANGED means bit-identical.",,,,
+,,,,
+Table,What it holds,Cells,Status,Which rows move
+Table 7,"Four arms, scenario A",4 arms + reference,MOVES,"composite, coverage and the institutional column all move; fixed arms recomputed on the paper's own city-only-institutional definition"
+Table 9,Per-value error over reported cells,30 cells,MOVES,"M1, M2, M3 rows in all five scenarios; M4A, M4B, M4C unchanged"
+Table 10,Per-value error on common cases,30 cells,UNCHANGED,"the like-for-like set excludes institutional cells, which are the only ones affected"
+Table 11,"Error by behaviour class, scenario A",36 cells,MOVES,"institutional row only, 3 of 36 cells"
+Table 12(a),"Composite error, available and zero-fill",35 rows,MOVES,"M0, M1, M2, M3 and slightly M4A, M4B, M4C"
+Table 12(b),Paired per-repetition differences,15 cells,MOVES,M4A - M3 composite in all five scenarios; the matched per-value column does not move; M4A - M4B moves marginally
+Table 13,Omission levels,4 rows,MOVES,M4A and M3 columns rerun and validated against the printed table; the Mfixed column does not reproduce and stays open
+Table 14,Error decomposition,10 rows,MOVES,"M3 and M1, M2 rows move; M4A barely"
+Prose,Claims quoting a moved number,14 statements,MOVES,see the Prose sheet; 9 are contradicted or reverse

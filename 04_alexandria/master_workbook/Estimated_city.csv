@@ -1,0 +1,14 @@
+"Estimated city = governorate ""Population (midyear)"" x (1 - Borg El Arab 2017 share of Egyptian population, qism + new city = 133543 of 5163750). Approved by the user 29 Nov 2026 (3:41) for these rows only. Definition differs slightly (midyear all residents vs 2017 census Egyptians). Not printed, not derived. Not CPI. Master untouched.",,,,,,,,,
+,,,,,,,,,
+Indicator,Year,Governorate value (printed),Share removed %,Estimated city value,Tag,Governorate source,Page,File,Master row
+Population (midyear),2013,4658381,2.586,4537908,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",38,file-b037144c,14161
+Population (midyear),2012,4564979,2.586,4446921,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",38,file-b037144c,14189
+Population (midyear),2011,4463887,2.586,4348444,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",38,file-b037144c,14217
+Population (midyear),2010,4397946,2.586,4284208,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",38,file-b037144c,14245
+Population (midyear),2009,4316741,2.586,4205103,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",38,file-b037144c,14273
+Population (midyear),2008,4238100,2.586,4128496,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14301
+Population (midyear),2007,4164750,2.586,4057043,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14329
+Population (midyear),2006,3919290,2.586,3817931,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14357
+Population (midyear),2005,3855993,2.586,3756271,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14385
+Population (midyear),2004,3790062,2.586,3692045,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14413
+Population (midyear),2003,3724360,2.586,3628042,"estimated city, 2017 Egyptians-population share applied, definition differs slightly, NOT printed","CAPMAS, Egypt Statistical Yearbook 2014 (Sept 2014)",39,file-b037144c,14441

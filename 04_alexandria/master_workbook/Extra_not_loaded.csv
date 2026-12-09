@@ -1,0 +1,10 @@
+Item,Egypt total,Urban,Rural,Page,Note
+Average annual household income (EGP),44193.8,51178.8,38305.1,125-127,Tables 3-1/3-2/3-3
+Sample households,23976,10967,13009,125-127,
+Sample households in 1 room,457,227,230,24-26,Tables 1-4 to 1-6
+Sample households in 2 rooms,1880,789,1092,24-26,"urban+rural=1881 vs total 1880, printed as is"
+Sample households 3 rooms,9286,4693,4593,24-26,
+Sample households 4+ rooms,12353,5259,7094,24-26,
+"Average annual household expenditure total (EGP), Vol IV",36709.8,42518.7,31812.7,page not checked,"Tables 1-1 (Egypt), 1-2 (Urban), 1-3 (Rural)"
+"Households connected to public sewerage network (%), Vol II",57.4,89.8,,105,"Table 3-1 total, 3-2 urban; rural not read"
+"Households with drinking water from public network (%), Vol II",93.2,97.4,,105,"Table 3-1 total, 3-2 urban; rural not read"

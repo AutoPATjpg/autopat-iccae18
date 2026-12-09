@@ -1,0 +1,8 @@
+Column,Meaning
+Level,"city, governorate or district"
+Place / Parent place,"name as printed, and the unit it sits in"
+Year,year of the value; blank if the source gives none
+Confidence,printed in source | derived by the assistant (provisional) | estimate from chart (not loaded into the app) | GIS layer attribute (derived sum of polygons; undercount flagged) (value read from or summed over a GIS layer attribute table; no printed page)
+Rule,"app takes the requested year if present, else the nearest year and shows the gap; no interpolation; 2032 values on the separate Future_Scenarios sheet (سيناريوهات مستقبلية)"
+Derived city rule,"City of Alexandria may be derived by (a) sum of the 16 aqsam, or (b) governorate minus Borg El Arab where the same table and year print both. Counts and areas only; ratios recomputed, never subtracted. Excluded: Qism Borg El Arab, New Borg El Arab city, North Coast (part). Rule confirmed 3:17; exclusion set fully confirmed by the user on 29 Nov 2026 (3:21 North Coast, 3:23 all of Borg El Arab, qism and new city)."
+Future_Scenarios (سيناريوهات مستقبلية),Plan or scenario values for the future (2032 and the 1997 plan to 2017). Not observed values. Formerly Scenario_2032.

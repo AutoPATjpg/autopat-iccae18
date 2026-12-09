@@ -1,0 +1,21 @@
+Prose claims that the new numbers touch,,,
+"Each row quotes the claim, gives what the variant A run supports, and says whether the claim is contradicted, reverses, moves, still holds, or could not be checked. Section numbers refer to the paper.",,,
+,,,
+Where,Claim as printed,What the new numbers give,Verdict
+Abstract,reduces the error of the composite index against a fixed hierarchy by 15% to 50% in five scenarios,"3.2%, 40.4%, 23.1%, -15.4%, 33.6%: 3% to 40%, negative in D",CONTRADICTED
+Abstract,"the four cells span 0.22 points, the lowest a fixed priority order with abstention",the four arms span 0.44 points and the lowest is the adaptive rule without abstention at 0.825,CONTRADICTED
+7,"below the fixed hierarchy in all five scenarios, by 25%, 50%, 34%, 15% and 37%","3.2%, 40.4%, 23.1%, -15.4%, 33.6%; false in D, where M3 1.289 is below M4A 1.488",CONTRADICTED
+7,it is the lowest of the seven methods in B and D only,B only; in D M3 (1.289) is below M4A (1.488),CONTRADICTED
+4.3,abstention lowers the fixed list from 1.466 to 1.245,"abstention raises it, 0.824 to 1.055",SIGN REVERSES
+4.3,"leaves the adaptive rule where it was, 1.330 to 1.327","raises it, 0.825 to 1.269",CONTRADICTED
+4.3,the adaptive rule is 0.135 (0.028) better than the fixed list with every cell filled,"no better: 0.825 against 0.824, a difference of 0.001",SIGN REVERSES
+4.3,0.083 (0.009) worse when both arms abstain,"0.214 (0.016) worse, 1.269 against 1.055",NUMBER MOVES
+4.3,the lowest the fixed list with abstention on 88.5% coverage,"the lowest is the adaptive rule without abstention, 0.825 on 100% coverage",CONTRADICTED
+4.6,"the fixed list with abstention is ahead of it, 1.245 against 1.327, 0.083 (0.009)","1.055 against 1.269, gap 0.214 (0.016)",NUMBER MOVES
+4.7,"the quantity that decides the sign is the hierarchy's error on the institutional class, 12.63 points here against 4.7 to 6.2 in the re-implementation","1.76 here, 1.27 under variant B, against 4.7 to 6.2: the re-implementation is now the larger number and the stated mechanism reverses",CONTRADICTED
+7,counting an empty cell as zero moves the adaptive rule's error in A from 1.327 to 6.538,1.269 to 6.527,NUMBER MOVES
+7,the four methods in scenario A span 0.605 points,"the span is 0.599, from 1.267 to 1.866",NUMBER MOVES
+4.6,"at 20% three of the four scenarios lie within one standard error of equality, growing to 11.3 standard errors in B","none lie within one standard error at 20%; the separation is 10.7 standard errors in B and 22.9 in D, and only scenario A is near equality at the design point, at 1.4",CONTRADICTED
+4.5,the two adaptive orders differ by at most 0.06 points,largest gap over the five scenarios is 0.057 in D,STILL HOLDS
+4.4,the adaptive rule and the fixed hierarchy tie at 1.78 on the like-for-like set,"unchanged, 1.785 for both in A",STILL HOLDS
+"4.6, 7",the adaptive rule is below both fixed comparators at every omission level (Table 13),"at 20, 40 and 60 percent omission the fixed hierarchy is now below the adaptive rule: M3 0.611, 0.637, 0.714 against M4A 0.911, 0.977, 1.033. Only at the published design is the adaptive rule still ahead, 1.264 against 1.492",CONTRADICTED

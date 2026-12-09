@@ -1,0 +1,1426 @@
+indicator_id,indicator_name,class,unit,year,spatial_level,truth,published,observed,num,den,score_truth,score_published
+CPI-1.2,Access to Improved Water,slow,%,2000,city,92.2355,,0,,,84.471,
+CPI-1.2,Access to Improved Water,slow,%,2000,excl,84.8355,84.4822,1,84.482161,1.0,69.671,68.964
+CPI-1.2,Access to Improved Water,slow,%,2000,gov,91.0345,92.0351,1,92.035101,1.0,82.069,84.07
+CPI-1.2,Access to Improved Water,slow,%,2001,city,92.2529,93.0722,1,93.072159,1.0,84.506,86.144
+CPI-1.2,Access to Improved Water,slow,%,2001,excl,84.8529,,0,,,69.706,
+CPI-1.2,Access to Improved Water,slow,%,2001,gov,91.0459,91.8199,1,91.81993,1.0,82.092,83.64
+CPI-1.2,Access to Improved Water,slow,%,2002,city,92.531,,0,,,85.062,
+CPI-1.2,Access to Improved Water,slow,%,2002,excl,85.131,85.0766,1,85.076643,1.0,70.262,70.153
+CPI-1.2,Access to Improved Water,slow,%,2002,gov,91.3181,92.2716,1,92.271618,1.0,82.636,84.543
+CPI-1.2,Access to Improved Water,slow,%,2003,city,91.9445,,0,,,83.889,
+CPI-1.2,Access to Improved Water,slow,%,2003,excl,84.5445,,0,,,69.089,
+CPI-1.2,Access to Improved Water,slow,%,2003,gov,90.7256,91.9816,1,91.981605,1.0,81.451,83.963
+CPI-1.2,Access to Improved Water,slow,%,2004,city,92.2248,,0,,,84.45,
+CPI-1.2,Access to Improved Water,slow,%,2004,excl,84.8248,,0,,,69.65,
+CPI-1.2,Access to Improved Water,slow,%,2004,gov,90.9999,,0,,,82.0,
+CPI-1.2,Access to Improved Water,slow,%,2005,city,91.9769,92.5292,1,92.529175,1.0,83.954,85.058
+CPI-1.2,Access to Improved Water,slow,%,2005,excl,84.5769,84.4446,1,84.444607,1.0,69.154,68.889
+CPI-1.2,Access to Improved Water,slow,%,2005,gov,90.7459,,0,,,81.492,
+CPI-1.2,Access to Improved Water,slow,%,2006,city,92.1073,,0,,,84.215,
+CPI-1.2,Access to Improved Water,slow,%,2006,excl,84.7073,,0,,,69.415,
+CPI-1.2,Access to Improved Water,slow,%,2006,gov,90.8703,,0,,,81.741,
+CPI-1.2,Access to Improved Water,slow,%,2007,city,92.0188,,0,,,84.038,
+CPI-1.2,Access to Improved Water,slow,%,2007,excl,84.6188,,0,,,69.238,
+CPI-1.2,Access to Improved Water,slow,%,2007,gov,90.7757,90.6337,1,90.633697,1.0,81.551,81.267
+CPI-1.2,Access to Improved Water,slow,%,2008,city,92.2178,,0,,,84.436,
+CPI-1.2,Access to Improved Water,slow,%,2008,excl,84.8178,,0,,,69.636,
+CPI-1.2,Access to Improved Water,slow,%,2008,gov,90.9686,90.599,1,90.599012,1.0,81.937,81.198
+CPI-1.2,Access to Improved Water,slow,%,2009,city,91.9069,,0,,,83.814,
+CPI-1.2,Access to Improved Water,slow,%,2009,excl,84.5069,,0,,,69.014,
+CPI-1.2,Access to Improved Water,slow,%,2009,gov,90.6516,,0,,,81.303,
+CPI-1.2,Access to Improved Water,slow,%,2010,city,92.0375,,0,,,84.075,
+CPI-1.2,Access to Improved Water,slow,%,2010,excl,84.6375,,0,,,69.275,
+CPI-1.2,Access to Improved Water,slow,%,2010,gov,90.776,,0,,,81.552,
+CPI-1.2,Access to Improved Water,slow,%,2011,city,91.7221,,0,,,83.444,
+CPI-1.2,Access to Improved Water,slow,%,2011,excl,84.3221,83.465,1,83.465014,1.0,68.644,66.93
+CPI-1.2,Access to Improved Water,slow,%,2011,gov,90.4546,89.8771,1,89.877142,1.0,80.909,79.754
+CPI-1.2,Access to Improved Water,slow,%,2012,city,92.4259,,0,,,84.852,
+CPI-1.2,Access to Improved Water,slow,%,2012,excl,85.0259,85.1424,1,85.142371,1.0,70.052,70.285
+CPI-1.2,Access to Improved Water,slow,%,2012,gov,91.1521,91.4046,1,91.404554,1.0,82.304,82.809
+CPI-1.2,Access to Improved Water,slow,%,2013,city,92.492,93.1021,1,93.102082,1.0,84.984,86.204
+CPI-1.2,Access to Improved Water,slow,%,2013,excl,85.092,,0,,,70.184,
+CPI-1.2,Access to Improved Water,slow,%,2013,gov,91.212,,0,,,82.424,
+CPI-1.2,Access to Improved Water,slow,%,2014,city,92.7606,92.4013,1,92.401269,1.0,85.521,84.803
+CPI-1.2,Access to Improved Water,slow,%,2014,excl,85.3606,,0,,,70.721,
+CPI-1.2,Access to Improved Water,slow,%,2014,gov,91.4744,91.0296,1,91.029628,1.0,82.949,82.059
+CPI-1.2,Access to Improved Water,slow,%,2015,city,92.1638,,0,,,84.328,
+CPI-1.2,Access to Improved Water,slow,%,2015,excl,84.7638,,0,,,69.528,
+CPI-1.2,Access to Improved Water,slow,%,2015,gov,90.8713,90.4944,1,90.494404,1.0,81.743,80.989
+CPI-1.2,Access to Improved Water,slow,%,2016,city,92.6556,,0,,,85.311,
+CPI-1.2,Access to Improved Water,slow,%,2016,excl,85.2556,,0,,,70.511,
+CPI-1.2,Access to Improved Water,slow,%,2016,gov,91.3568,,0,,,82.714,
+CPI-1.2,Access to Improved Water,slow,%,2017,city,92.1546,,0,,,84.309,
+CPI-1.2,Access to Improved Water,slow,%,2017,excl,84.7546,,0,,,69.509,
+CPI-1.2,Access to Improved Water,slow,%,2017,gov,90.8495,91.5187,1,91.518716,1.0,81.699,83.037
+CPI-1.2,Access to Improved Water,slow,%,2018,city,92.4507,,0,,,84.901,
+CPI-1.2,Access to Improved Water,slow,%,2018,excl,85.0507,,0,,,70.101,
+CPI-1.2,Access to Improved Water,slow,%,2018,gov,91.1393,,0,,,82.279,
+CPI-1.2,Access to Improved Water,slow,%,2019,city,92.4506,,0,,,84.901,
+CPI-1.2,Access to Improved Water,slow,%,2019,excl,85.0506,,0,,,70.101,
+CPI-1.2,Access to Improved Water,slow,%,2019,gov,91.1329,91.3378,1,91.337765,1.0,82.266,82.676
+CPI-1.2,Access to Improved Water,slow,%,2020,city,92.4174,,0,,,84.835,
+CPI-1.2,Access to Improved Water,slow,%,2020,excl,85.0174,84.1195,1,84.119468,1.0,70.035,68.239
+CPI-1.2,Access to Improved Water,slow,%,2020,gov,91.0933,90.4078,1,90.4078,1.0,82.187,80.816
+CPI-1.2,Access to Improved Water,slow,%,2021,city,92.2158,,0,,,84.432,
+CPI-1.2,Access to Improved Water,slow,%,2021,excl,84.8158,82.9447,1,82.944694,1.0,69.632,65.889
+CPI-1.2,Access to Improved Water,slow,%,2021,gov,90.8852,90.7949,1,90.794854,1.0,81.77,81.59
+CPI-1.2,Access to Improved Water,slow,%,2022,city,92.5986,,0,,,85.197,
+CPI-1.2,Access to Improved Water,slow,%,2022,excl,85.1986,,0,,,70.397,
+CPI-1.2,Access to Improved Water,slow,%,2022,gov,91.2616,91.933,1,91.933016,1.0,82.523,83.866
+CPI-1.2,Access to Improved Water,slow,%,2023,city,93.003,,0,,,86.006,
+CPI-1.2,Access to Improved Water,slow,%,2023,excl,85.603,,0,,,71.206,
+CPI-1.2,Access to Improved Water,slow,%,2023,gov,91.6595,90.8762,1,90.876245,1.0,83.319,81.752
+CPI-1.2,Access to Improved Water,slow,%,2024,city,92.305,,0,,,84.61,
+CPI-1.2,Access to Improved Water,slow,%,2024,excl,84.905,,0,,,69.81,
+CPI-1.2,Access to Improved Water,slow,%,2024,gov,90.9551,,0,,,81.91,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2000,city,59.2822,,0,,,52.097,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2000,excl,47.2822,,0,,,37.979,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2000,gov,57.3346,,0,,,49.805,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2001,city,60.2216,,0,,,53.202,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2001,excl,48.2216,,0,,,39.084,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2001,gov,58.2644,58.3038,1,58.303782,1.0,50.899,50.946
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2002,city,61.0047,,0,,,54.123,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2002,excl,49.0047,,0,,,40.006,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2002,gov,59.0378,,0,,,51.809,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2003,city,62.4765,,0,,,55.855,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2003,excl,50.4765,,0,,,41.737,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2003,gov,60.4999,,0,,,53.529,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2004,city,63.4197,,0,,,56.964,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2004,excl,51.4197,51.3466,1,51.346617,1.0,42.847,42.761
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2004,gov,61.4334,,0,,,54.627,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2005,city,64.6709,,0,,,58.436,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2005,excl,52.6709,,0,,,44.319,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2005,gov,62.6748,,0,,,56.088,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2006,city,65.0974,,0,,,58.938,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2006,excl,53.0974,,0,,,44.821,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2006,gov,63.0915,61.1671,1,61.167101,1.0,56.578,54.314
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2007,city,65.9109,,0,,,59.895,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2007,excl,53.9109,52.4931,1,52.493086,1.0,45.778,44.11
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2007,gov,63.8952,64.4613,1,64.461254,1.0,57.524,58.19
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2008,city,66.5104,,0,,,60.6,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2008,excl,54.5104,56.6245,1,56.624464,1.0,46.483,48.97
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2008,gov,64.4847,64.26,1,64.259987,1.0,58.217,57.953
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2009,city,67.6527,,0,,,61.944,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2009,excl,55.6527,,0,,,47.827,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2009,gov,65.6171,65.3312,1,65.331212,1.0,59.55,59.213
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2010,city,68.5605,,0,,,63.012,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2010,excl,56.5605,,0,,,48.895,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2010,gov,66.5149,,0,,,60.606,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2011,city,69.6408,,0,,,64.283,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2011,excl,57.6408,56.5876,1,56.587592,1.0,50.166,48.927
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2011,gov,67.5852,65.1055,1,65.105488,1.0,61.865,58.948
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2012,city,70.2853,,0,,,65.042,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2012,excl,58.2853,,0,,,50.924,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2012,gov,68.2197,,0,,,62.611,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2013,city,71.6977,,0,,,66.703,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2013,excl,59.6977,,0,,,52.586,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2013,gov,69.6221,,0,,,64.261,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2014,city,72.6259,,0,,,67.795,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2014,excl,60.6259,,0,,,53.678,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2014,gov,70.5402,,0,,,65.341,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2015,city,73.3119,,0,,,68.602,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2015,excl,61.3119,,0,,,54.485,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2015,gov,71.216,,0,,,66.136,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2016,city,74.3804,,0,,,69.859,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2016,excl,62.3804,,0,,,55.742,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2016,gov,72.2743,,0,,,67.381,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2017,city,76.029,,0,,,71.799,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2017,excl,64.029,,0,,,57.681,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2017,gov,73.9127,72.216,1,72.215993,1.0,69.309,67.313
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2018,city,77.0528,,0,,,73.003,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2018,excl,65.0528,,0,,,58.886,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2018,gov,74.9262,,0,,,70.501,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2019,city,78.407,77.8871,1,77.887148,1.0,74.597,73.985
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2019,excl,66.407,67.6553,1,67.655297,1.0,60.479,61.947
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2019,gov,76.2701,,0,,,72.082,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2020,city,79.8858,79.093,1,79.09303,1.0,76.336,75.404
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2020,excl,67.8858,,0,,,62.219,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2020,gov,77.7385,,0,,,73.81,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2021,city,81.7526,,0,,,78.533,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2021,excl,69.7526,,0,,,64.415,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2021,gov,79.595,77.6773,1,77.677338,1.0,75.994,73.738
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2022,city,83.3644,,0,,,80.429,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2022,excl,71.3644,,0,,,66.311,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2022,gov,81.1963,,0,,,77.878,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2023,city,84.3983,,0,,,81.645,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2023,excl,72.3983,,0,,,67.527,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2023,gov,82.2197,,0,,,79.082,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2024,city,85.42,85.625,1,85.62505,1.0,82.847,83.088
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2024,excl,73.42,,0,,,68.729,
+CPI-1.3,Access to Improved Sanitation,cumulative,%,2024,gov,83.2309,,0,,,80.272,
+CPI-1.4,Access to Electricity,slow,%,2000,city,96.665,,0,,,96.665,
+CPI-1.4,Access to Electricity,slow,%,2000,excl,94.065,,0,,,94.065,
+CPI-1.4,Access to Electricity,slow,%,2000,gov,96.243,96.5481,1,96.548085,1.0,96.243,96.548
+CPI-1.4,Access to Electricity,slow,%,2001,city,97.0926,,0,,,97.093,
+CPI-1.4,Access to Electricity,slow,%,2001,excl,94.4926,,0,,,94.493,
+CPI-1.4,Access to Electricity,slow,%,2001,gov,96.6685,97.357,1,97.357029,1.0,96.669,97.357
+CPI-1.4,Access to Electricity,slow,%,2002,city,96.9143,,0,,,96.914,
+CPI-1.4,Access to Electricity,slow,%,2002,excl,94.3143,,0,,,94.314,
+CPI-1.4,Access to Electricity,slow,%,2002,gov,96.4881,96.4644,1,96.464432,1.0,96.488,96.464
+CPI-1.4,Access to Electricity,slow,%,2003,city,96.6797,,0,,,96.68,
+CPI-1.4,Access to Electricity,slow,%,2003,excl,94.0797,,0,,,94.08,
+CPI-1.4,Access to Electricity,slow,%,2003,gov,96.2515,96.0381,1,96.038115,1.0,96.251,96.038
+CPI-1.4,Access to Electricity,slow,%,2004,city,96.1063,,0,,,96.106,
+CPI-1.4,Access to Electricity,slow,%,2004,excl,93.5063,93.6486,1,93.648618,1.0,93.506,93.649
+CPI-1.4,Access to Electricity,slow,%,2004,gov,95.6759,95.737,1,95.737025,1.0,95.676,95.737
+CPI-1.4,Access to Electricity,slow,%,2005,city,96.8526,95.6025,1,95.60254,1.0,96.853,95.603
+CPI-1.4,Access to Electricity,slow,%,2005,excl,94.2526,93.9722,1,93.972223,1.0,94.253,93.972
+CPI-1.4,Access to Electricity,slow,%,2005,gov,96.4201,96.8105,1,96.810488,1.0,96.42,96.81
+CPI-1.4,Access to Electricity,slow,%,2006,city,96.7439,,0,,,96.744,
+CPI-1.4,Access to Electricity,slow,%,2006,excl,94.1439,,0,,,94.144,
+CPI-1.4,Access to Electricity,slow,%,2006,gov,96.3093,97.2778,1,97.277811,1.0,96.309,97.278
+CPI-1.4,Access to Electricity,slow,%,2007,city,96.4356,96.4836,1,96.483606,1.0,96.436,96.484
+CPI-1.4,Access to Electricity,slow,%,2007,excl,93.8356,,0,,,93.836,
+CPI-1.4,Access to Electricity,slow,%,2007,gov,95.9988,96.6368,1,96.636823,1.0,95.999,96.637
+CPI-1.4,Access to Electricity,slow,%,2008,city,96.9073,,0,,,96.907,
+CPI-1.4,Access to Electricity,slow,%,2008,excl,94.3073,94.6482,1,94.648246,1.0,94.307,94.648
+CPI-1.4,Access to Electricity,slow,%,2008,gov,96.4684,97.3211,1,97.32108,1.0,96.468,97.321
+CPI-1.4,Access to Electricity,slow,%,2009,city,96.6561,,0,,,96.656,
+CPI-1.4,Access to Electricity,slow,%,2009,excl,94.0561,,0,,,94.056,
+CPI-1.4,Access to Electricity,slow,%,2009,gov,96.2151,96.7806,1,96.780626,1.0,96.215,96.781
+CPI-1.4,Access to Electricity,slow,%,2010,city,97.3673,,0,,,97.367,
+CPI-1.4,Access to Electricity,slow,%,2010,excl,94.7673,,0,,,94.767,
+CPI-1.4,Access to Electricity,slow,%,2010,gov,96.9241,96.6592,1,96.659167,1.0,96.924,96.659
+CPI-1.4,Access to Electricity,slow,%,2011,city,96.944,98.4882,1,98.488173,1.0,96.944,98.488
+CPI-1.4,Access to Electricity,slow,%,2011,excl,94.344,,0,,,94.344,
+CPI-1.4,Access to Electricity,slow,%,2011,gov,96.4986,97.181,1,97.181013,1.0,96.499,97.181
+CPI-1.4,Access to Electricity,slow,%,2012,city,97.2949,,0,,,97.295,
+CPI-1.4,Access to Electricity,slow,%,2012,excl,94.6949,,0,,,94.695,
+CPI-1.4,Access to Electricity,slow,%,2012,gov,96.8474,97.1364,1,97.136362,1.0,96.847,97.136
+CPI-1.4,Access to Electricity,slow,%,2013,city,97.0138,,0,,,97.014,
+CPI-1.4,Access to Electricity,slow,%,2013,excl,94.4138,,0,,,94.414,
+CPI-1.4,Access to Electricity,slow,%,2013,gov,96.5641,,0,,,96.564,
+CPI-1.4,Access to Electricity,slow,%,2014,city,96.2806,,0,,,96.281,
+CPI-1.4,Access to Electricity,slow,%,2014,excl,93.6806,,0,,,93.681,
+CPI-1.4,Access to Electricity,slow,%,2014,gov,95.8287,96.6471,1,96.647091,1.0,95.829,96.647
+CPI-1.4,Access to Electricity,slow,%,2015,city,96.4541,,0,,,96.454,
+CPI-1.4,Access to Electricity,slow,%,2015,excl,93.8541,,0,,,93.854,
+CPI-1.4,Access to Electricity,slow,%,2015,gov,96.0,96.3144,1,96.314431,1.0,96.0,96.314
+CPI-1.4,Access to Electricity,slow,%,2016,city,96.3046,97.9935,1,97.993485,1.0,96.305,97.993
+CPI-1.4,Access to Electricity,slow,%,2016,excl,93.7046,94.6703,1,94.670299,1.0,93.705,94.67
+CPI-1.4,Access to Electricity,slow,%,2016,gov,95.8482,,0,,,95.848,
+CPI-1.4,Access to Electricity,slow,%,2017,city,96.5917,,0,,,96.592,
+CPI-1.4,Access to Electricity,slow,%,2017,excl,93.9917,,0,,,93.992,
+CPI-1.4,Access to Electricity,slow,%,2017,gov,96.1331,95.9874,1,95.987369,1.0,96.133,95.987
+CPI-1.4,Access to Electricity,slow,%,2018,city,96.3623,,0,,,96.362,
+CPI-1.4,Access to Electricity,slow,%,2018,excl,93.7623,94.317,1,94.316972,1.0,93.762,94.317
+CPI-1.4,Access to Electricity,slow,%,2018,gov,95.9015,96.3298,1,96.329795,1.0,95.902,96.33
+CPI-1.4,Access to Electricity,slow,%,2019,city,96.5651,,0,,,96.565,
+CPI-1.4,Access to Electricity,slow,%,2019,excl,93.9651,,0,,,93.965,
+CPI-1.4,Access to Electricity,slow,%,2019,gov,96.1021,96.5936,1,96.593574,1.0,96.102,96.594
+CPI-1.4,Access to Electricity,slow,%,2020,city,96.5541,,0,,,96.554,
+CPI-1.4,Access to Electricity,slow,%,2020,excl,93.9541,,0,,,93.954,
+CPI-1.4,Access to Electricity,slow,%,2020,gov,96.0889,95.8045,1,95.804499,1.0,96.089,95.804
+CPI-1.4,Access to Electricity,slow,%,2021,city,96.6619,96.02,1,96.019981,1.0,96.662,96.02
+CPI-1.4,Access to Electricity,slow,%,2021,excl,94.0619,,0,,,94.062,
+CPI-1.4,Access to Electricity,slow,%,2021,gov,96.1944,96.0689,1,96.068896,1.0,96.194,96.069
+CPI-1.4,Access to Electricity,slow,%,2022,city,95.9421,,0,,,95.942,
+CPI-1.4,Access to Electricity,slow,%,2022,excl,93.3421,,0,,,93.342,
+CPI-1.4,Access to Electricity,slow,%,2022,gov,95.4723,94.7335,1,94.733522,1.0,95.472,94.734
+CPI-1.4,Access to Electricity,slow,%,2023,city,96.5572,,0,,,96.557,
+CPI-1.4,Access to Electricity,slow,%,2023,excl,93.9572,,0,,,93.957,
+CPI-1.4,Access to Electricity,slow,%,2023,gov,96.0852,,0,,,96.085,
+CPI-1.4,Access to Electricity,slow,%,2024,city,96.9702,,0,,,96.97,
+CPI-1.4,Access to Electricity,slow,%,2024,excl,94.3702,,0,,,94.37,
+CPI-1.4,Access to Electricity,slow,%,2024,gov,96.4959,96.2337,1,96.23366,1.0,96.496,96.234
+CPI-1.5,Sufficient Living Area,cumulative,%,2000,city,11.8452,,0,,,16.899,
+CPI-1.5,Sufficient Living Area,cumulative,%,2000,excl,2.8452,,0,,,0.624,
+CPI-1.5,Sufficient Living Area,cumulative,%,2000,gov,10.3845,9.3699,1,9.369909,1.0,14.258,12.423
+CPI-1.5,Sufficient Living Area,cumulative,%,2001,city,12.93,,0,,,18.861,
+CPI-1.5,Sufficient Living Area,cumulative,%,2001,excl,3.93,,0,,,2.586,
+CPI-1.5,Sufficient Living Area,cumulative,%,2001,gov,11.4621,,0,,,16.206,
+CPI-1.5,Sufficient Living Area,cumulative,%,2002,city,13.8612,14.2102,1,14.210191,1.0,20.545,21.176
+CPI-1.5,Sufficient Living Area,cumulative,%,2002,excl,4.8612,,0,,,4.27,
+CPI-1.5,Sufficient Living Area,cumulative,%,2002,gov,12.386,,0,,,17.877,
+CPI-1.5,Sufficient Living Area,cumulative,%,2003,city,15.8221,,0,,,24.091,
+CPI-1.5,Sufficient Living Area,cumulative,%,2003,excl,6.8221,,0,,,7.816,
+CPI-1.5,Sufficient Living Area,cumulative,%,2003,gov,14.3396,,0,,,21.41,
+CPI-1.5,Sufficient Living Area,cumulative,%,2004,city,16.7717,,0,,,25.808,
+CPI-1.5,Sufficient Living Area,cumulative,%,2004,excl,7.7717,,0,,,9.533,
+CPI-1.5,Sufficient Living Area,cumulative,%,2004,gov,15.2819,15.377,1,15.377018,1.0,23.114,23.286
+CPI-1.5,Sufficient Living Area,cumulative,%,2005,city,17.6787,,0,,,27.448,
+CPI-1.5,Sufficient Living Area,cumulative,%,2005,excl,8.6787,,0,,,11.173,
+CPI-1.5,Sufficient Living Area,cumulative,%,2005,gov,16.1816,16.4703,1,16.470258,1.0,24.741,25.263
+CPI-1.5,Sufficient Living Area,cumulative,%,2006,city,18.7211,,0,,,29.333,
+CPI-1.5,Sufficient Living Area,cumulative,%,2006,excl,9.7211,8.9015,1,8.9015,1.0,13.058,11.576
+CPI-1.5,Sufficient Living Area,cumulative,%,2006,gov,17.2167,17.1981,1,17.198089,1.0,26.612,26.579
+CPI-1.5,Sufficient Living Area,cumulative,%,2007,city,19.657,,0,,,31.025,
+CPI-1.5,Sufficient Living Area,cumulative,%,2007,excl,10.657,,0,,,14.75,
+CPI-1.5,Sufficient Living Area,cumulative,%,2007,gov,18.1451,17.3125,1,17.312521,1.0,28.291,26.786
+CPI-1.5,Sufficient Living Area,cumulative,%,2008,city,20.5106,,0,,,32.569,
+CPI-1.5,Sufficient Living Area,cumulative,%,2008,excl,11.5106,,0,,,16.294,
+CPI-1.5,Sufficient Living Area,cumulative,%,2008,gov,18.9914,,0,,,29.822,
+CPI-1.5,Sufficient Living Area,cumulative,%,2009,city,21.649,,0,,,34.627,
+CPI-1.5,Sufficient Living Area,cumulative,%,2009,excl,12.649,,0,,,18.353,
+CPI-1.5,Sufficient Living Area,cumulative,%,2009,gov,20.1223,20.9786,1,20.978578,1.0,31.867,33.415
+CPI-1.5,Sufficient Living Area,cumulative,%,2010,city,22.7617,,0,,,36.64,
+CPI-1.5,Sufficient Living Area,cumulative,%,2010,excl,13.7617,,0,,,20.365,
+CPI-1.5,Sufficient Living Area,cumulative,%,2010,gov,21.2275,,0,,,33.865,
+CPI-1.5,Sufficient Living Area,cumulative,%,2011,city,23.5269,,0,,,38.023,
+CPI-1.5,Sufficient Living Area,cumulative,%,2011,excl,14.5269,,0,,,21.749,
+CPI-1.5,Sufficient Living Area,cumulative,%,2011,gov,21.9853,19.5929,1,19.592914,1.0,35.236,30.909
+CPI-1.5,Sufficient Living Area,cumulative,%,2012,city,24.3946,,0,,,39.592,
+CPI-1.5,Sufficient Living Area,cumulative,%,2012,excl,15.3946,,0,,,23.317,
+CPI-1.5,Sufficient Living Area,cumulative,%,2012,gov,22.8454,24.2107,1,24.210705,1.0,36.791,39.26
+CPI-1.5,Sufficient Living Area,cumulative,%,2013,city,25.1521,23.9474,1,23.947363,1.0,40.962,38.784
+CPI-1.5,Sufficient Living Area,cumulative,%,2013,excl,16.1521,,0,,,24.687,
+CPI-1.5,Sufficient Living Area,cumulative,%,2013,gov,23.5954,21.4135,1,21.413509,1.0,38.147,34.202
+CPI-1.5,Sufficient Living Area,cumulative,%,2014,city,26.1538,,0,,,42.774,
+CPI-1.5,Sufficient Living Area,cumulative,%,2014,excl,17.1538,,0,,,26.499,
+CPI-1.5,Sufficient Living Area,cumulative,%,2014,gov,24.5895,,0,,,39.945,
+CPI-1.5,Sufficient Living Area,cumulative,%,2015,city,26.763,,0,,,43.875,
+CPI-1.5,Sufficient Living Area,cumulative,%,2015,excl,17.763,16.6695,1,16.669452,1.0,27.6,25.623
+CPI-1.5,Sufficient Living Area,cumulative,%,2015,gov,25.191,,0,,,41.033,
+CPI-1.5,Sufficient Living Area,cumulative,%,2016,city,28.2121,,0,,,46.496,
+CPI-1.5,Sufficient Living Area,cumulative,%,2016,excl,19.2121,,0,,,30.221,
+CPI-1.5,Sufficient Living Area,cumulative,%,2016,gov,26.6325,27.2281,1,27.228111,1.0,43.639,44.716
+CPI-1.5,Sufficient Living Area,cumulative,%,2017,city,29.2839,29.3596,1,29.359582,1.0,48.434,48.571
+CPI-1.5,Sufficient Living Area,cumulative,%,2017,excl,20.2839,,0,,,32.159,
+CPI-1.5,Sufficient Living Area,cumulative,%,2017,gov,27.6966,,0,,,45.564,
+CPI-1.5,Sufficient Living Area,cumulative,%,2018,city,30.1309,,0,,,49.966,
+CPI-1.5,Sufficient Living Area,cumulative,%,2018,excl,21.1309,,0,,,33.691,
+CPI-1.5,Sufficient Living Area,cumulative,%,2018,gov,28.536,,0,,,47.081,
+CPI-1.5,Sufficient Living Area,cumulative,%,2019,city,30.5273,,0,,,50.682,
+CPI-1.5,Sufficient Living Area,cumulative,%,2019,excl,21.5273,,0,,,34.407,
+CPI-1.5,Sufficient Living Area,cumulative,%,2019,gov,28.9246,,0,,,47.784,
+CPI-1.5,Sufficient Living Area,cumulative,%,2020,city,31.3412,,0,,,52.154,
+CPI-1.5,Sufficient Living Area,cumulative,%,2020,excl,22.3412,,0,,,35.879,
+CPI-1.5,Sufficient Living Area,cumulative,%,2020,gov,29.7308,29.496,1,29.496045,1.0,49.242,48.817
+CPI-1.5,Sufficient Living Area,cumulative,%,2021,city,32.4886,,0,,,54.229,
+CPI-1.5,Sufficient Living Area,cumulative,%,2021,excl,23.4886,23.2527,1,23.252741,1.0,37.954,37.528
+CPI-1.5,Sufficient Living Area,cumulative,%,2021,gov,30.8704,,0,,,51.303,
+CPI-1.5,Sufficient Living Area,cumulative,%,2022,city,33.4966,,0,,,56.052,
+CPI-1.5,Sufficient Living Area,cumulative,%,2022,excl,24.4966,,0,,,39.777,
+CPI-1.5,Sufficient Living Area,cumulative,%,2022,gov,31.8705,31.8996,1,31.899607,1.0,53.111,53.164
+CPI-1.5,Sufficient Living Area,cumulative,%,2023,city,34.3579,,0,,,57.609,
+CPI-1.5,Sufficient Living Area,cumulative,%,2023,excl,25.3579,,0,,,41.334,
+CPI-1.5,Sufficient Living Area,cumulative,%,2023,gov,32.724,33.0709,1,33.070885,1.0,54.655,55.282
+CPI-1.5,Sufficient Living Area,cumulative,%,2024,city,35.2093,,0,,,59.149,
+CPI-1.5,Sufficient Living Area,cumulative,%,2024,excl,26.2093,,0,,,42.874,
+CPI-1.5,Sufficient Living Area,cumulative,%,2024,gov,33.5675,,0,,,56.18,
+CPI-2.1,Literacy Rate (15+),slow,%,2000,city,66.4053,,0,,,60.548,
+CPI-2.1,Literacy Rate (15+),slow,%,2000,excl,60.2053,61.4047,1,61.404696,1.0,53.245,54.658
+CPI-2.1,Literacy Rate (15+),slow,%,2000,gov,65.399,65.3988,1,65.398772,1.0,59.363,59.363
+CPI-2.1,Literacy Rate (15+),slow,%,2001,city,65.9908,,0,,,60.06,
+CPI-2.1,Literacy Rate (15+),slow,%,2001,excl,59.7908,,0,,,52.757,
+CPI-2.1,Literacy Rate (15+),slow,%,2001,gov,64.9796,67.5735,1,67.573473,1.0,58.869,61.924
+CPI-2.1,Literacy Rate (15+),slow,%,2002,city,66.3031,,0,,,60.428,
+CPI-2.1,Literacy Rate (15+),slow,%,2002,excl,60.1031,,0,,,53.125,
+CPI-2.1,Literacy Rate (15+),slow,%,2002,gov,65.2869,,0,,,59.231,
+CPI-2.1,Literacy Rate (15+),slow,%,2003,city,66.038,,0,,,60.115,
+CPI-2.1,Literacy Rate (15+),slow,%,2003,excl,59.838,,0,,,52.813,
+CPI-2.1,Literacy Rate (15+),slow,%,2003,gov,65.0167,68.2864,1,68.286414,1.0,58.913,62.764
+CPI-2.1,Literacy Rate (15+),slow,%,2004,city,66.5805,,0,,,60.754,
+CPI-2.1,Literacy Rate (15+),slow,%,2004,excl,60.3805,62.1485,1,62.148548,1.0,53.452,55.534
+CPI-2.1,Literacy Rate (15+),slow,%,2004,gov,65.5543,65.3238,1,65.323802,1.0,59.546,59.274
+CPI-2.1,Literacy Rate (15+),slow,%,2005,city,67.0535,,0,,,61.312,
+CPI-2.1,Literacy Rate (15+),slow,%,2005,excl,60.8535,,0,,,54.009,
+CPI-2.1,Literacy Rate (15+),slow,%,2005,gov,66.0222,67.2596,1,67.259552,1.0,60.097,61.554
+CPI-2.1,Literacy Rate (15+),slow,%,2006,city,68.064,,0,,,62.502,
+CPI-2.1,Literacy Rate (15+),slow,%,2006,excl,61.864,,0,,,55.199,
+CPI-2.1,Literacy Rate (15+),slow,%,2006,gov,67.0276,66.4152,1,66.415222,1.0,61.281,60.56
+CPI-2.1,Literacy Rate (15+),slow,%,2007,city,68.6554,,0,,,63.198,
+CPI-2.1,Literacy Rate (15+),slow,%,2007,excl,62.4554,,0,,,55.896,
+CPI-2.1,Literacy Rate (15+),slow,%,2007,gov,67.6139,68.5847,1,68.584657,1.0,61.972,63.115
+CPI-2.1,Literacy Rate (15+),slow,%,2008,city,68.1398,,0,,,62.591,
+CPI-2.1,Literacy Rate (15+),slow,%,2008,excl,61.9398,,0,,,55.288,
+CPI-2.1,Literacy Rate (15+),slow,%,2008,gov,67.0932,,0,,,61.358,
+CPI-2.1,Literacy Rate (15+),slow,%,2009,city,68.3338,68.7542,1,68.754174,1.0,62.82,63.315
+CPI-2.1,Literacy Rate (15+),slow,%,2009,excl,62.1338,,0,,,55.517,
+CPI-2.1,Literacy Rate (15+),slow,%,2009,gov,67.2821,65.283,1,65.282969,1.0,61.581,59.226
+CPI-2.1,Literacy Rate (15+),slow,%,2010,city,67.7347,69.5493,1,69.549307,1.0,62.114,64.251
+CPI-2.1,Literacy Rate (15+),slow,%,2010,excl,61.5347,,0,,,54.811,
+CPI-2.1,Literacy Rate (15+),slow,%,2010,gov,66.6778,65.463,1,65.462955,1.0,60.869,59.438
+CPI-2.1,Literacy Rate (15+),slow,%,2011,city,67.9062,,0,,,62.316,
+CPI-2.1,Literacy Rate (15+),slow,%,2011,excl,61.7062,,0,,,55.013,
+CPI-2.1,Literacy Rate (15+),slow,%,2011,gov,66.8442,68.2848,1,68.284835,1.0,61.065,62.762
+CPI-2.1,Literacy Rate (15+),slow,%,2012,city,68.4964,,0,,,63.011,
+CPI-2.1,Literacy Rate (15+),slow,%,2012,excl,62.2964,62.2866,1,62.286603,1.0,55.708,55.697
+CPI-2.1,Literacy Rate (15+),slow,%,2012,gov,67.4292,69.8424,1,69.842413,1.0,61.754,64.596
+CPI-2.1,Literacy Rate (15+),slow,%,2013,city,68.4641,,0,,,62.973,
+CPI-2.1,Literacy Rate (15+),slow,%,2013,excl,62.2641,,0,,,55.67,
+CPI-2.1,Literacy Rate (15+),slow,%,2013,gov,67.3917,67.019,1,67.018987,1.0,61.71,61.271
+CPI-2.1,Literacy Rate (15+),slow,%,2014,city,68.9779,,0,,,63.578,
+CPI-2.1,Literacy Rate (15+),slow,%,2014,excl,62.7779,,0,,,56.276,
+CPI-2.1,Literacy Rate (15+),slow,%,2014,gov,67.9003,68.3571,1,68.357141,1.0,62.309,62.847
+CPI-2.1,Literacy Rate (15+),slow,%,2015,city,68.973,,0,,,63.572,
+CPI-2.1,Literacy Rate (15+),slow,%,2015,excl,62.773,,0,,,56.27,
+CPI-2.1,Literacy Rate (15+),slow,%,2015,gov,67.8902,68.6522,1,68.65222,1.0,62.297,63.195
+CPI-2.1,Literacy Rate (15+),slow,%,2016,city,69.2179,68.1924,1,68.192448,1.0,63.861,62.653
+CPI-2.1,Literacy Rate (15+),slow,%,2016,excl,63.0179,,0,,,56.558,
+CPI-2.1,Literacy Rate (15+),slow,%,2016,gov,68.1298,65.6729,1,65.672938,1.0,62.579,59.685
+CPI-2.1,Literacy Rate (15+),slow,%,2017,city,69.5723,67.8217,1,67.821739,1.0,64.278,62.216
+CPI-2.1,Literacy Rate (15+),slow,%,2017,excl,63.3723,,0,,,56.976,
+CPI-2.1,Literacy Rate (15+),slow,%,2017,gov,68.4789,67.5678,1,67.567754,1.0,62.99,61.917
+CPI-2.1,Literacy Rate (15+),slow,%,2018,city,69.7009,,0,,,64.43,
+CPI-2.1,Literacy Rate (15+),slow,%,2018,excl,63.5009,,0,,,57.127,
+CPI-2.1,Literacy Rate (15+),slow,%,2018,gov,68.6022,,0,,,63.136,
+CPI-2.1,Literacy Rate (15+),slow,%,2019,city,69.5137,,0,,,64.209,
+CPI-2.1,Literacy Rate (15+),slow,%,2019,excl,63.3137,,0,,,56.907,
+CPI-2.1,Literacy Rate (15+),slow,%,2019,gov,68.4096,68.3103,1,68.310343,1.0,62.909,62.792
+CPI-2.1,Literacy Rate (15+),slow,%,2020,city,69.6092,,0,,,64.322,
+CPI-2.1,Literacy Rate (15+),slow,%,2020,excl,63.4092,63.6399,1,63.639885,1.0,57.019,57.291
+CPI-2.1,Literacy Rate (15+),slow,%,2020,gov,68.4998,69.9138,1,69.913774,1.0,63.015,64.681
+CPI-2.1,Literacy Rate (15+),slow,%,2021,city,70.2632,,0,,,65.092,
+CPI-2.1,Literacy Rate (15+),slow,%,2021,excl,64.0632,,0,,,57.789,
+CPI-2.1,Literacy Rate (15+),slow,%,2021,gov,69.1484,70.9635,1,70.963487,1.0,63.779,65.917
+CPI-2.1,Literacy Rate (15+),slow,%,2022,city,70.9465,,0,,,65.897,
+CPI-2.1,Literacy Rate (15+),slow,%,2022,excl,64.7465,,0,,,58.594,
+CPI-2.1,Literacy Rate (15+),slow,%,2022,gov,69.8263,70.8418,1,70.841792,1.0,64.577,65.774
+CPI-2.1,Literacy Rate (15+),slow,%,2023,city,71.0518,,0,,,66.021,
+CPI-2.1,Literacy Rate (15+),slow,%,2023,excl,64.8518,,0,,,58.718,
+CPI-2.1,Literacy Rate (15+),slow,%,2023,gov,69.9262,,0,,,64.695,
+CPI-2.1,Literacy Rate (15+),slow,%,2024,city,70.5535,,0,,,65.434,
+CPI-2.1,Literacy Rate (15+),slow,%,2024,excl,64.3535,,0,,,58.131,
+CPI-2.1,Literacy Rate (15+),slow,%,2024,gov,69.4225,71.3793,1,71.379309,1.0,64.102,66.407
+CPI-3.1,Unemployment Rate,fast,%,2000,city,12.56,,0,,,42.5,
+CPI-3.1,Unemployment Rate,fast,%,2000,excl,15.06,,0,,,51.691,
+CPI-3.1,Unemployment Rate,fast,%,2000,gov,12.9658,12.0487,1,12.048714,1.0,43.992,40.62
+CPI-3.1,Unemployment Rate,fast,%,2001,city,12.1866,,0,,,41.127,
+CPI-3.1,Unemployment Rate,fast,%,2001,excl,14.6866,,0,,,50.318,
+CPI-3.1,Unemployment Rate,fast,%,2001,gov,12.5943,11.4323,1,11.432297,1.0,42.626,38.354
+CPI-3.1,Unemployment Rate,fast,%,2002,city,12.7789,,0,,,43.305,
+CPI-3.1,Unemployment Rate,fast,%,2002,excl,15.2789,,0,,,52.496,
+CPI-3.1,Unemployment Rate,fast,%,2002,gov,13.1887,13.42,1,13.41996,1.0,44.811,45.662
+CPI-3.1,Unemployment Rate,fast,%,2003,city,12.5913,,0,,,42.615,
+CPI-3.1,Unemployment Rate,fast,%,2003,excl,15.0913,,0,,,51.806,
+CPI-3.1,Unemployment Rate,fast,%,2003,gov,13.003,12.0169,1,12.016907,1.0,44.129,40.503
+CPI-3.1,Unemployment Rate,fast,%,2004,city,11.4117,,0,,,38.278,
+CPI-3.1,Unemployment Rate,fast,%,2004,excl,13.9117,13.3657,1,13.365689,1.0,47.469,45.462
+CPI-3.1,Unemployment Rate,fast,%,2004,gov,11.8255,12.8298,1,12.829847,1.0,39.8,43.492
+CPI-3.1,Unemployment Rate,fast,%,2005,city,10.3537,,0,,,34.389,
+CPI-3.1,Unemployment Rate,fast,%,2005,excl,12.8537,,0,,,43.58,
+CPI-3.1,Unemployment Rate,fast,%,2005,gov,10.7696,11.5263,1,11.526301,1.0,35.918,38.7
+CPI-3.1,Unemployment Rate,fast,%,2006,city,10.4339,,0,,,34.683,
+CPI-3.1,Unemployment Rate,fast,%,2006,excl,12.9339,,0,,,43.875,
+CPI-3.1,Unemployment Rate,fast,%,2006,gov,10.8518,,0,,,36.22,
+CPI-3.1,Unemployment Rate,fast,%,2007,city,10.4794,,0,,,34.851,
+CPI-3.1,Unemployment Rate,fast,%,2007,excl,12.9794,,0,,,44.042,
+CPI-3.1,Unemployment Rate,fast,%,2007,gov,10.8994,11.4379,1,11.437939,1.0,36.395,38.375
+CPI-3.1,Unemployment Rate,fast,%,2008,city,11.264,,0,,,37.735,
+CPI-3.1,Unemployment Rate,fast,%,2008,excl,13.764,,0,,,46.927,
+CPI-3.1,Unemployment Rate,fast,%,2008,gov,11.6861,14.0513,1,14.051344,1.0,39.287,47.983
+CPI-3.1,Unemployment Rate,fast,%,2009,city,11.2459,,0,,,37.669,
+CPI-3.1,Unemployment Rate,fast,%,2009,excl,13.7459,,0,,,46.86,
+CPI-3.1,Unemployment Rate,fast,%,2009,gov,11.67,12.2397,1,12.239746,1.0,39.228,41.323
+CPI-3.1,Unemployment Rate,fast,%,2010,city,12.1268,,0,,,40.907,
+CPI-3.1,Unemployment Rate,fast,%,2010,excl,14.6268,13.9684,1,13.968409,1.0,50.099,47.678
+CPI-3.1,Unemployment Rate,fast,%,2010,gov,12.553,,0,,,42.474,
+CPI-3.1,Unemployment Rate,fast,%,2011,city,11.952,13.128,1,13.127986,1.0,40.265,44.588
+CPI-3.1,Unemployment Rate,fast,%,2011,excl,14.452,,0,,,49.456,
+CPI-3.1,Unemployment Rate,fast,%,2011,gov,12.3802,13.2219,1,13.221934,1.0,41.839,44.934
+CPI-3.1,Unemployment Rate,fast,%,2012,city,10.8487,,0,,,36.209,
+CPI-3.1,Unemployment Rate,fast,%,2012,excl,13.3487,,0,,,45.4,
+CPI-3.1,Unemployment Rate,fast,%,2012,gov,11.279,11.5986,1,11.598553,1.0,37.791,38.965
+CPI-3.1,Unemployment Rate,fast,%,2013,city,11.1652,,0,,,37.372,
+CPI-3.1,Unemployment Rate,fast,%,2013,excl,13.6652,13.2161,1,13.216079,1.0,46.563,44.912
+CPI-3.1,Unemployment Rate,fast,%,2013,gov,11.5976,10.694,1,10.693986,1.0,38.962,35.64
+CPI-3.1,Unemployment Rate,fast,%,2014,city,11.0803,,0,,,37.06,
+CPI-3.1,Unemployment Rate,fast,%,2014,excl,13.5803,13.7073,1,13.707341,1.0,46.251,46.718
+CPI-3.1,Unemployment Rate,fast,%,2014,gov,11.5149,10.5165,1,10.516526,1.0,38.658,34.987
+CPI-3.1,Unemployment Rate,fast,%,2015,city,10.6967,,0,,,35.65,
+CPI-3.1,Unemployment Rate,fast,%,2015,excl,13.1967,,0,,,44.841,
+CPI-3.1,Unemployment Rate,fast,%,2015,gov,11.1334,10.9524,1,10.95237,1.0,37.255,36.59
+CPI-3.1,Unemployment Rate,fast,%,2016,city,11.1072,,0,,,37.159,
+CPI-3.1,Unemployment Rate,fast,%,2016,excl,13.6072,13.3763,1,13.376308,1.0,46.35,45.501
+CPI-3.1,Unemployment Rate,fast,%,2016,gov,11.546,12.3483,1,12.34832,1.0,38.772,41.722
+CPI-3.1,Unemployment Rate,fast,%,2017,city,11.0619,11.0974,1,11.097416,1.0,36.992,37.123
+CPI-3.1,Unemployment Rate,fast,%,2017,excl,13.5619,,0,,,46.183,
+CPI-3.1,Unemployment Rate,fast,%,2017,gov,11.5028,11.2815,1,11.281502,1.0,38.613,37.8
+CPI-3.1,Unemployment Rate,fast,%,2018,city,11.7426,,0,,,39.495,
+CPI-3.1,Unemployment Rate,fast,%,2018,excl,14.2426,13.5284,1,13.528383,1.0,48.686,46.06
+CPI-3.1,Unemployment Rate,fast,%,2018,gov,12.1857,12.8292,1,12.829152,1.0,41.124,43.49
+CPI-3.1,Unemployment Rate,fast,%,2019,city,10.9929,,0,,,36.739,
+CPI-3.1,Unemployment Rate,fast,%,2019,excl,13.4929,,0,,,45.93,
+CPI-3.1,Unemployment Rate,fast,%,2019,gov,11.4381,12.1233,1,12.123299,1.0,38.375,40.894
+CPI-3.1,Unemployment Rate,fast,%,2020,city,11.8319,10.0016,1,10.001553,1.0,39.823,33.094
+CPI-3.1,Unemployment Rate,fast,%,2020,excl,14.3319,,0,,,49.014,
+CPI-3.1,Unemployment Rate,fast,%,2020,gov,12.2793,12.6612,1,12.661217,1.0,41.468,42.872
+CPI-3.1,Unemployment Rate,fast,%,2021,city,11.7804,,0,,,39.634,
+CPI-3.1,Unemployment Rate,fast,%,2021,excl,14.2804,,0,,,48.825,
+CPI-3.1,Unemployment Rate,fast,%,2021,gov,12.2299,,0,,,41.286,
+CPI-3.1,Unemployment Rate,fast,%,2022,city,10.8232,,0,,,36.115,
+CPI-3.1,Unemployment Rate,fast,%,2022,excl,13.3232,,0,,,45.306,
+CPI-3.1,Unemployment Rate,fast,%,2022,gov,11.2749,10.7729,1,10.772916,1.0,37.775,35.93
+CPI-3.1,Unemployment Rate,fast,%,2023,city,9.5002,,0,,,31.251,
+CPI-3.1,Unemployment Rate,fast,%,2023,excl,12.0002,,0,,,40.442,
+CPI-3.1,Unemployment Rate,fast,%,2023,gov,9.9541,,0,,,32.919,
+CPI-3.1,Unemployment Rate,fast,%,2024,city,9.0961,,0,,,29.765,
+CPI-3.1,Unemployment Rate,fast,%,2024,excl,11.5961,12.3945,1,12.394522,1.0,38.956,41.892
+CPI-3.1,Unemployment Rate,fast,%,2024,gov,9.5521,,0,,,31.442,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2000,city,71.2804,,0,,,68.022,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2000,excl,69.4804,71.9947,1,nan,nan,63.304,69.894
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2000,gov,70.9883,70.5937,1,nan,nan,67.256,66.222
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2001,city,71.4937,,0,,,68.581,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2001,excl,69.6937,,0,,,63.863,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2001,gov,71.2001,71.845,1,nan,nan,67.812,69.502
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2002,city,71.8826,70.2458,1,nan,nan,69.6,65.31
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2002,excl,70.0826,,0,,,64.882,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2002,gov,71.5875,70.526,1,nan,nan,68.827,66.045
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2003,city,71.551,,0,,,68.731,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2003,excl,69.751,,0,,,64.013,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2003,gov,71.2545,72.0063,1,nan,nan,67.954,69.925
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2004,city,71.2072,74.4685,1,nan,nan,67.83,76.379
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2004,excl,69.4072,,0,,,63.112,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2004,gov,70.9093,73.0184,1,nan,nan,67.049,72.578
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2005,city,71.342,,0,,,68.184,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2005,excl,69.542,,0,,,63.465,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2005,gov,71.0426,,0,,,67.399,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2006,city,71.679,72.314,1,nan,nan,69.067,70.731
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2006,excl,69.879,,0,,,64.349,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2006,gov,71.3781,,0,,,68.278,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2007,city,71.9068,,0,,,69.664,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2007,excl,70.1068,,0,,,64.946,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2007,gov,71.6044,71.4668,1,nan,nan,68.871,68.511
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2008,city,71.7116,,0,,,69.152,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2008,excl,69.9116,,0,,,64.434,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2008,gov,71.4077,70.477,1,nan,nan,68.356,65.916
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2009,city,71.8946,,0,,,69.632,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2009,excl,70.0946,,0,,,64.914,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2009,gov,71.5892,71.7328,1,nan,nan,68.832,69.208
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2010,city,71.8705,70.6219,1,nan,nan,69.569,66.296
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2010,excl,70.0705,69.0217,1,nan,nan,64.851,62.101
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2010,gov,71.5637,,0,,,68.764,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2011,city,72.4371,74.4369,1,nan,nan,71.054,76.296
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2011,excl,70.6371,,0,,,66.336,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2011,gov,72.1287,72.9911,1,nan,nan,70.246,72.506
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2012,city,72.4218,,0,,,71.014,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2012,excl,70.6218,71.0798,1,nan,nan,66.296,67.496
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2012,gov,72.112,69.6851,1,nan,nan,70.202,63.84
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2013,city,72.569,,0,,,71.4,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2013,excl,70.769,,0,,,66.681,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2013,gov,72.2576,70.0086,1,nan,nan,70.584,64.688
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2014,city,72.6043,,0,,,71.492,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2014,excl,70.8043,,0,,,66.774,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2014,gov,72.2914,,0,,,70.672,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2015,city,72.3146,69.9175,1,nan,nan,70.733,64.449
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2015,excl,70.5146,,0,,,66.015,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2015,gov,72.0002,73.2968,1,nan,nan,69.909,73.308
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2016,city,72.579,,0,,,71.426,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2016,excl,70.779,70.2104,1,nan,nan,66.708,65.217
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2016,gov,72.263,71.7497,1,nan,nan,70.598,69.252
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2017,city,72.5876,70.5759,1,nan,nan,71.449,66.175
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2017,excl,70.7876,,0,,,66.73,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2017,gov,72.2702,,0,,,70.616,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2018,city,72.7118,,0,,,71.774,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2018,excl,70.9118,,0,,,67.056,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2018,gov,72.3928,,0,,,70.938,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2019,city,72.6382,,0,,,71.581,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2019,excl,70.8382,,0,,,66.863,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2019,gov,72.3177,72.0422,1,nan,nan,70.741,70.019
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2020,city,72.9576,,0,,,72.418,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2020,excl,71.1576,71.2029,1,nan,nan,67.7,67.819
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2020,gov,72.6355,,0,,,71.574,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2021,city,72.9817,,0,,,72.482,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2021,excl,71.1817,,0,,,67.763,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2021,gov,72.6581,75.167,1,nan,nan,71.633,78.21
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2022,city,73.0019,,0,,,72.535,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2022,excl,71.2019,,0,,,67.816,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2022,gov,72.6767,73.1351,1,nan,nan,71.682,72.884
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2023,city,73.3545,,0,,,73.459,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2023,excl,71.5545,,0,,,68.74,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2023,gov,73.0277,,0,,,72.602,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2024,city,73.5157,,0,,,73.881,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2024,excl,71.7157,,0,,,69.163,
+CPI-QOL-1.1,Life Expectancy at Birth,slow,years,2024,gov,73.1873,,0,,,73.02,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2000,city,40.65,,0,,,24.6,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2000,excl,46.65,,0,,,21.436,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2000,gov,41.6238,40.634,1,nan,nan,24.025,24.61
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2001,city,40.2702,,0,,,24.832,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2001,excl,46.2702,,0,,,21.612,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2001,gov,41.2488,39.925,1,nan,nan,24.243,25.047
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2002,city,42.8267,,0,,,23.35,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2002,excl,48.8267,,0,,,20.481,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2002,gov,43.8101,,0,,,22.826,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2003,city,38.4663,,0,,,25.997,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2003,excl,44.4663,,0,,,22.489,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2003,gov,39.4546,,0,,,25.346,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2004,city,35.1532,,0,,,28.447,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2004,excl,41.1532,41.2763,1,nan,nan,24.299,24.227
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2004,gov,36.1463,,0,,,27.665,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2005,city,34.781,34.4352,1,nan,nan,28.751,29.04
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2005,excl,40.781,,0,,,24.521,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2005,gov,35.779,,0,,,27.949,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2006,city,36.1943,37.4881,1,nan,nan,27.629,26.675
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2006,excl,42.1943,,0,,,23.7,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2006,gov,37.1972,38.0472,1,nan,nan,26.884,26.283
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2007,city,36.9144,36.7914,1,nan,nan,27.09,27.18
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2007,excl,42.9144,,0,,,23.302,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2007,gov,37.9223,,0,,,26.37,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2008,city,35.7094,,0,,,28.004,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2008,excl,41.7094,,0,,,23.975,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2008,gov,36.7223,37.5871,1,nan,nan,27.231,26.605
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2009,city,35.4242,,0,,,28.229,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2009,excl,41.4242,,0,,,24.141,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2009,gov,36.4419,,0,,,27.441,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2010,city,34.8279,,0,,,28.713,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2010,excl,40.8279,,0,,,24.493,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2010,gov,35.8506,35.7409,1,nan,nan,27.894,27.979
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2011,city,35.443,,0,,,28.214,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2011,excl,41.443,,0,,,24.13,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2011,gov,36.4708,,0,,,27.419,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2012,city,32.936,,0,,,30.362,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2012,excl,38.936,,0,,,25.683,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2012,gov,33.9688,34.1396,1,nan,nan,29.439,29.291
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2013,city,32.1318,,0,,,31.122,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2013,excl,38.1318,,0,,,26.225,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2013,gov,33.1696,33.2483,1,nan,nan,30.148,30.077
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2014,city,32.8839,,0,,,30.41,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2014,excl,38.8839,,0,,,25.718,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2014,gov,33.9268,34.0064,1,nan,nan,29.475,29.406
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2015,city,33.2736,32.7852,1,nan,nan,30.054,30.502
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2015,excl,39.2736,,0,,,25.462,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2015,gov,34.3216,33.8328,1,nan,nan,29.136,29.557
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2016,city,32.9965,33.8495,1,nan,nan,30.306,29.543
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2016,excl,38.9965,,0,,,25.643,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2016,gov,34.0495,35.0457,1,nan,nan,29.369,28.534
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2017,city,32.3968,,0,,,30.867,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2017,excl,38.3968,,0,,,26.044,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2017,gov,33.455,,0,,,29.891,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2018,city,31.6279,,0,,,31.618,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2018,excl,37.6279,,0,,,26.576,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2018,gov,32.6912,,0,,,30.589,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2019,city,33.9728,,0,,,29.435,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2019,excl,39.9728,,0,,,25.017,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2019,gov,35.0413,,0,,,28.538,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2020,city,30.4362,,0,,,32.856,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2020,excl,36.4362,37.0889,1,nan,nan,27.445,26.962
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2020,gov,31.5098,,0,,,31.736,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2021,city,32.4854,,0,,,30.783,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2021,excl,38.4854,,0,,,25.984,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2021,gov,33.5642,,0,,,29.794,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2022,city,31.4898,,0,,,31.756,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2022,excl,37.4898,,0,,,26.674,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2022,gov,32.5739,,0,,,30.699,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2023,city,33.3985,34.4102,1,nan,nan,29.941,29.061
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2023,excl,39.3985,,0,,,25.382,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2023,gov,34.4878,33.7281,1,nan,nan,28.996,29.649
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2024,city,34.629,,0,,,28.878,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2024,excl,40.629,,0,,,24.613,
+CPI-ES-1.2,PM2.5 Concentration,volatile,ug/m3,2024,gov,35.7235,,0,,,27.993,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2000,city,2.14,,0,,,4.82,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2000,excl,2.44,,0,,,5.499,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2000,gov,2.1887,2.1738,1,nan,nan,4.93,4.897
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2001,city,2.1398,2.1659,1,nan,nan,4.82,4.879
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2001,excl,2.4398,,0,,,5.498,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2001,gov,2.1887,2.1996,1,nan,nan,4.93,4.955
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2002,city,2.1486,2.1609,1,nan,nan,4.84,4.867
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2002,excl,2.4486,,0,,,5.519,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2002,gov,2.1978,2.2442,1,nan,nan,4.951,5.056
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2003,city,2.1723,,0,,,4.893,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2003,excl,2.4723,,0,,,5.572,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2003,gov,2.2217,2.1989,1,nan,nan,5.005,4.953
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2004,city,2.1815,,0,,,4.914,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2004,excl,2.4815,,0,,,5.593,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2004,gov,2.2312,2.1912,1,nan,nan,5.026,4.936
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2005,city,2.2463,,0,,,5.061,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2005,excl,2.5463,2.4896,1,nan,nan,5.74,5.611
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2005,gov,2.2962,2.3922,1,nan,nan,5.174,5.391
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2006,city,2.4038,,0,,,5.417,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2006,excl,2.7038,2.6669,1,nan,nan,6.096,6.013
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2006,gov,2.454,2.4426,1,nan,nan,5.531,5.505
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2007,city,2.5308,,0,,,5.704,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2007,excl,2.8308,,0,,,6.383,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2007,gov,2.5812,2.6093,1,nan,nan,5.818,5.882
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2008,city,2.4522,2.4436,1,nan,nan,5.526,5.507
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2008,excl,2.7522,,0,,,6.205,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2008,gov,2.5028,2.5654,1,nan,nan,5.641,5.783
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2009,city,2.5976,2.6601,1,nan,nan,5.856,5.997
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2009,excl,2.8976,,0,,,6.534,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2009,gov,2.6484,2.6835,1,nan,nan,5.971,6.05
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2010,city,2.6398,,0,,,5.951,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2010,excl,2.9398,2.9328,1,nan,nan,6.63,6.614
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2010,gov,2.6909,2.6941,1,nan,nan,6.067,6.074
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2011,city,2.6868,,0,,,6.057,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2011,excl,2.9868,,0,,,6.736,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2011,gov,2.7382,,0,,,6.174,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2012,city,2.6941,,0,,,6.074,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2012,excl,2.9941,2.922,1,nan,nan,6.753,6.59
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2012,gov,2.7458,2.673,1,nan,nan,6.191,6.026
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2013,city,2.6065,,0,,,5.876,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2013,excl,2.9065,2.9345,1,nan,nan,6.555,6.618
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2013,gov,2.6583,,0,,,5.993,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2014,city,2.5705,2.58,1,nan,nan,5.794,5.816
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2014,excl,2.8705,,0,,,6.473,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2014,gov,2.6227,2.5979,1,nan,nan,5.912,5.856
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2015,city,2.6026,,0,,,5.867,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2015,excl,2.9026,,0,,,6.546,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2015,gov,2.655,,0,,,5.985,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2016,city,2.7289,,0,,,6.153,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2016,excl,3.0289,,0,,,6.832,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2016,gov,2.7816,2.7524,1,nan,nan,6.272,6.206
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2017,city,2.7826,,0,,,6.274,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2017,excl,3.0826,,0,,,6.953,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2017,gov,2.8355,2.8762,1,nan,nan,6.394,6.486
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2018,city,2.6572,2.649,1,nan,nan,5.99,5.972
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2018,excl,2.9572,2.9903,1,nan,nan,6.669,6.744
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2018,gov,2.7103,2.6906,1,nan,nan,6.111,6.066
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2019,city,2.6467,,0,,,5.967,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2019,excl,2.9467,,0,,,6.646,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2019,gov,2.7001,,0,,,6.088,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2020,city,2.8618,2.8885,1,nan,nan,6.454,6.514
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2020,excl,3.1618,,0,,,7.132,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2020,gov,2.9155,2.9624,1,nan,nan,6.575,6.681
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2021,city,2.9009,,0,,,6.542,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2021,excl,3.2009,,0,,,7.221,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2021,gov,2.9549,,0,,,6.664,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2022,city,2.7661,2.6686,1,nan,nan,6.237,6.016
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2022,excl,3.0661,,0,,,6.916,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2022,gov,2.8203,2.8238,1,nan,nan,6.36,6.367
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2023,city,2.9328,,0,,,6.614,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2023,excl,3.2328,3.209,1,nan,nan,7.293,7.239
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2023,gov,2.9873,2.9487,1,nan,nan,6.738,6.65
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2024,city,3.0788,,0,,,6.944,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2024,excl,3.3788,,0,,,7.623,
+CPI-ES-1.3,CO2 Emissions per capita,fast,t/cap,2024,gov,3.1335,3.1865,1,nan,nan,7.068,7.188
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2000,city,49.7467,,0,,,49.747,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2000,excl,35.7467,,0,,,35.747,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2000,gov,47.4744,,0,,,47.474,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2001,city,51.6476,,0,,,51.648,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2001,excl,37.6476,,0,,,37.648,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2001,gov,49.3641,46.8298,1,46.829838,1.0,49.364,46.83
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2002,city,52.6278,,0,,,52.628,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2002,excl,38.6278,,0,,,38.628,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2002,gov,50.3331,50.2076,1,50.207614,1.0,50.333,50.208
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2003,city,54.3326,,0,,,54.333,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2003,excl,40.3326,,0,,,40.333,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2003,gov,52.0266,49.8872,1,49.887227,1.0,52.027,49.887
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2004,city,55.1313,,0,,,55.131,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2004,excl,41.1313,,0,,,41.131,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2004,gov,52.8139,,0,,,52.814,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2005,city,55.5671,,0,,,55.567,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2005,excl,41.5671,41.8563,1,41.856255,1.0,41.567,41.856
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2005,gov,53.2383,,0,,,53.238,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2006,city,56.849,,0,,,56.849,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2006,excl,42.849,,0,,,42.849,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2006,gov,54.5088,53.1388,1,53.138809,1.0,54.509,53.139
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2007,city,58.222,,0,,,58.222,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2007,excl,44.222,,0,,,44.222,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2007,gov,55.8703,,0,,,55.87,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2008,city,61.465,,0,,,61.465,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2008,excl,47.465,,0,,,47.465,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2008,gov,59.1017,58.4471,1,58.447131,1.0,59.102,58.447
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2009,city,63.2248,,0,,,63.225,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2009,excl,49.2248,,0,,,49.225,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2009,gov,60.8499,,0,,,60.85,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2010,city,65.9337,,0,,,65.934,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2010,excl,51.9337,53.5393,1,53.539284,1.0,51.934,53.539
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2010,gov,63.5473,61.8413,1,61.841254,1.0,63.547,61.841
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2011,city,66.142,,0,,,66.142,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2011,excl,52.142,,0,,,52.142,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2011,gov,63.7439,,0,,,63.744,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2012,city,68.2797,,0,,,68.28,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2012,excl,54.2797,,0,,,54.28,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2012,gov,65.8699,66.2336,1,66.233609,1.0,65.87,66.234
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2013,city,71.358,,0,,,71.358,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2013,excl,57.358,,0,,,57.358,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2013,gov,68.9364,,0,,,68.936,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2014,city,73.1354,,0,,,73.135,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2014,excl,59.1354,,0,,,59.135,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2014,gov,70.702,,0,,,70.702,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2015,city,74.6001,,0,,,74.6,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2015,excl,60.6001,,0,,,60.6,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2015,gov,72.1548,,0,,,72.155,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2016,city,77.6463,,0,,,77.646,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2016,excl,63.6463,,0,,,63.646,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2016,gov,75.1892,,0,,,75.189,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2017,city,79.4661,,0,,,79.466,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2017,excl,65.4661,,0,,,65.466,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2017,gov,76.997,,0,,,76.997,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2018,city,80.6002,,0,,,80.6,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2018,excl,66.6002,,0,,,66.6,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2018,gov,78.1192,76.9615,1,76.961487,1.0,78.119,76.961
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2019,city,82.281,,0,,,82.281,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2019,excl,68.281,,0,,,68.281,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2019,gov,79.7879,78.5554,1,78.555444,1.0,79.788,78.555
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2020,city,84.1639,,0,,,84.164,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2020,excl,70.1639,,0,,,70.164,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2020,gov,81.6587,82.2819,1,82.281919,1.0,81.659,82.282
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2021,city,86.0514,,0,,,86.051,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2021,excl,72.0514,,0,,,72.051,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2021,gov,83.5341,,0,,,83.534,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2022,city,88.7257,,0,,,88.726,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2022,excl,74.7257,,0,,,74.726,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2022,gov,86.1962,87.3809,1,87.380914,1.0,86.196,87.381
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2023,city,89.3047,,0,,,89.305,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2023,excl,75.3047,76.1975,1,76.19753,1.0,75.305,76.198
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2023,gov,86.763,,0,,,86.763,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2024,city,91.5675,,0,,,91.567,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2024,excl,77.5675,,0,,,77.567,
+CPI-ID-5.1,Street Intersection Density,cumulative,int/km2,2024,gov,89.0135,88.7762,1,88.776201,1.0,89.014,88.776
+CPI-UGL-1.1,Voter Turnout,event,%,2000,city,44.0,,0,,,44.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2000,excl,39.0,39.1899,1,39.189907,1.0,39.0,39.19
+CPI-UGL-1.1,Voter Turnout,event,%,2000,gov,43.1885,,0,,,43.188,
+CPI-UGL-1.1,Voter Turnout,event,%,2001,city,44.0,,0,,,44.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2001,excl,39.0,,0,,,39.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2001,gov,43.1845,,0,,,43.184,
+CPI-UGL-1.1,Voter Turnout,event,%,2002,city,44.0,,0,,,44.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2002,excl,39.0,,0,,,39.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2002,gov,43.1805,,0,,,43.18,
+CPI-UGL-1.1,Voter Turnout,event,%,2003,city,44.0,,0,,,44.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2003,excl,39.0,,0,,,39.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2003,gov,43.1764,,0,,,43.176,
+CPI-UGL-1.1,Voter Turnout,event,%,2004,city,44.0,43.2497,1,43.249712,1.0,44.0,43.25
+CPI-UGL-1.1,Voter Turnout,event,%,2004,excl,39.0,,0,,,39.0,
+CPI-UGL-1.1,Voter Turnout,event,%,2004,gov,43.1724,43.6253,1,43.625263,1.0,43.172,43.625
+CPI-UGL-1.1,Voter Turnout,event,%,2005,city,30.0133,32.1022,1,32.102165,1.0,30.013,32.102
+CPI-UGL-1.1,Voter Turnout,event,%,2005,excl,25.0133,,0,,,25.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2005,gov,29.1816,29.8732,1,29.873222,1.0,29.182,29.873
+CPI-UGL-1.1,Voter Turnout,event,%,2006,city,30.0133,,0,,,30.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2006,excl,25.0133,,0,,,25.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2006,gov,29.1775,29.4732,1,29.47323,1.0,29.178,29.473
+CPI-UGL-1.1,Voter Turnout,event,%,2007,city,30.0133,,0,,,30.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2007,excl,25.0133,,0,,,25.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2007,gov,29.1734,,0,,,29.173,
+CPI-UGL-1.1,Voter Turnout,event,%,2008,city,30.0133,,0,,,30.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2008,excl,25.0133,,0,,,25.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2008,gov,29.1693,28.5168,1,28.516794,1.0,29.169,28.517
+CPI-UGL-1.1,Voter Turnout,event,%,2009,city,30.0133,,0,,,30.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2009,excl,25.0133,,0,,,25.013,
+CPI-UGL-1.1,Voter Turnout,event,%,2009,gov,29.1652,28.4027,1,28.40271,1.0,29.165,28.403
+CPI-UGL-1.1,Voter Turnout,event,%,2010,city,49.195,,0,,,49.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2010,excl,44.195,,0,,,44.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2010,gov,48.3427,48.294,1,48.293951,1.0,48.343,48.294
+CPI-UGL-1.1,Voter Turnout,event,%,2011,city,49.195,,0,,,49.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2011,excl,44.195,,0,,,44.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2011,gov,48.3385,49.4703,1,49.470292,1.0,48.339,49.47
+CPI-UGL-1.1,Voter Turnout,event,%,2012,city,49.195,,0,,,49.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2012,excl,44.195,,0,,,44.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2012,gov,48.3343,48.3703,1,48.370261,1.0,48.334,48.37
+CPI-UGL-1.1,Voter Turnout,event,%,2013,city,49.195,,0,,,49.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2013,excl,44.195,,0,,,44.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2013,gov,48.3301,,0,,,48.33,
+CPI-UGL-1.1,Voter Turnout,event,%,2014,city,49.195,,0,,,49.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2014,excl,44.195,,0,,,44.195,
+CPI-UGL-1.1,Voter Turnout,event,%,2014,gov,48.3259,50.3057,1,50.305701,1.0,48.326,50.306
+CPI-UGL-1.1,Voter Turnout,event,%,2015,city,44.8216,,0,,,44.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2015,excl,39.8216,,0,,,39.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2015,gov,43.9483,,0,,,43.948,
+CPI-UGL-1.1,Voter Turnout,event,%,2016,city,44.8216,,0,,,44.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2016,excl,39.8216,,0,,,39.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2016,gov,43.9441,44.0813,1,44.081257,1.0,43.944,44.081
+CPI-UGL-1.1,Voter Turnout,event,%,2017,city,44.8216,,0,,,44.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2017,excl,39.8216,,0,,,39.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2017,gov,43.9398,,0,,,43.94,
+CPI-UGL-1.1,Voter Turnout,event,%,2018,city,44.8216,40.5327,1,40.532728,1.0,44.822,40.533
+CPI-UGL-1.1,Voter Turnout,event,%,2018,excl,39.8216,,0,,,39.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2018,gov,43.9355,,0,,,43.936,
+CPI-UGL-1.1,Voter Turnout,event,%,2019,city,44.8216,,0,,,44.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2019,excl,39.8216,,0,,,39.822,
+CPI-UGL-1.1,Voter Turnout,event,%,2019,gov,43.9312,,0,,,43.931,
+CPI-UGL-1.1,Voter Turnout,event,%,2020,city,35.5443,,0,,,35.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2020,excl,30.5443,,0,,,30.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2020,gov,34.6496,32.3394,1,32.339441,1.0,34.65,32.339
+CPI-UGL-1.1,Voter Turnout,event,%,2021,city,35.5443,,0,,,35.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2021,excl,30.5443,,0,,,30.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2021,gov,34.6453,,0,,,34.645,
+CPI-UGL-1.1,Voter Turnout,event,%,2022,city,35.5443,,0,,,35.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2022,excl,30.5443,,0,,,30.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2022,gov,34.6409,,0,,,34.641,
+CPI-UGL-1.1,Voter Turnout,event,%,2023,city,35.5443,37.2513,1,37.251278,1.0,35.544,37.251
+CPI-UGL-1.1,Voter Turnout,event,%,2023,excl,30.5443,,0,,,30.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2023,gov,34.6366,33.9391,1,33.939069,1.0,34.637,33.939
+CPI-UGL-1.1,Voter Turnout,event,%,2024,city,35.5443,,0,,,35.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2024,excl,30.5443,,0,,,30.544,
+CPI-UGL-1.1,Voter Turnout,event,%,2024,gov,34.6322,35.4738,1,35.473753,1.0,34.632,35.474
+IPUMS-PPR,Persons per Room,slow,ratio,2000,city,1.9106,,0,,,56.423,
+IPUMS-PPR,Persons per Room,slow,ratio,2000,excl,1.7906,,0,,,51.623,
+IPUMS-PPR,Persons per Room,slow,ratio,2000,gov,1.89,1.9062,1,1.0,0.524607,55.6,56.248
+IPUMS-PPR,Persons per Room,slow,ratio,2001,city,1.9082,,0,,,56.327,
+IPUMS-PPR,Persons per Room,slow,ratio,2001,excl,1.7882,,0,,,51.527,
+IPUMS-PPR,Persons per Room,slow,ratio,2001,gov,1.8875,1.9468,1,1.0,0.513659,55.501,57.873
+IPUMS-PPR,Persons per Room,slow,ratio,2002,city,1.9082,1.9787,1,1.0,0.505391,56.329,59.147
+IPUMS-PPR,Persons per Room,slow,ratio,2002,excl,1.7882,,0,,,51.529,
+IPUMS-PPR,Persons per Room,slow,ratio,2002,gov,1.8875,1.812,1,1.0,0.551885,55.498,52.479
+IPUMS-PPR,Persons per Room,slow,ratio,2003,city,1.87,1.9199,1,1.0,0.520851,54.799,56.797
+IPUMS-PPR,Persons per Room,slow,ratio,2003,excl,1.75,,0,,,49.999,
+IPUMS-PPR,Persons per Room,slow,ratio,2003,gov,1.8491,,0,,,53.964,
+IPUMS-PPR,Persons per Room,slow,ratio,2004,city,1.8705,,0,,,54.82,
+IPUMS-PPR,Persons per Room,slow,ratio,2004,excl,1.7505,,0,,,50.02,
+IPUMS-PPR,Persons per Room,slow,ratio,2004,gov,1.8495,1.8342,1,1.0,0.545206,53.981,53.367
+IPUMS-PPR,Persons per Room,slow,ratio,2005,city,1.8331,,0,,,53.323,
+IPUMS-PPR,Persons per Room,slow,ratio,2005,excl,1.7131,,0,,,48.523,
+IPUMS-PPR,Persons per Room,slow,ratio,2005,gov,1.812,1.7391,1,1.0,0.575017,52.479,49.563
+IPUMS-PPR,Persons per Room,slow,ratio,2006,city,1.8496,,0,,,53.985,
+IPUMS-PPR,Persons per Room,slow,ratio,2006,excl,1.7296,1.7271,1,1.0,0.579014,49.185,49.083
+IPUMS-PPR,Persons per Room,slow,ratio,2006,gov,1.8284,,0,,,53.137,
+IPUMS-PPR,Persons per Room,slow,ratio,2007,city,1.8123,1.8184,1,1.0,0.549929,52.492,52.737
+IPUMS-PPR,Persons per Room,slow,ratio,2007,excl,1.6923,,0,,,47.692,
+IPUMS-PPR,Persons per Room,slow,ratio,2007,gov,1.791,1.8138,1,1.0,0.551332,51.638,52.552
+IPUMS-PPR,Persons per Room,slow,ratio,2008,city,1.8129,1.8792,1,1.0,0.532145,52.515,55.167
+IPUMS-PPR,Persons per Room,slow,ratio,2008,excl,1.6929,,0,,,47.715,
+IPUMS-PPR,Persons per Room,slow,ratio,2008,gov,1.7914,1.8006,1,1.0,0.555379,51.658,52.023
+IPUMS-PPR,Persons per Room,slow,ratio,2009,city,1.8398,,0,,,53.593,
+IPUMS-PPR,Persons per Room,slow,ratio,2009,excl,1.7198,,0,,,48.793,
+IPUMS-PPR,Persons per Room,slow,ratio,2009,gov,1.8183,1.7795,1,1.0,0.561951,52.732,51.181
+IPUMS-PPR,Persons per Room,slow,ratio,2010,city,1.8062,1.7985,1,1.0,0.556017,52.248,51.94
+IPUMS-PPR,Persons per Room,slow,ratio,2010,excl,1.6862,1.6602,1,1.0,0.602347,47.448,46.407
+IPUMS-PPR,Persons per Room,slow,ratio,2010,gov,1.7846,1.7828,1,1.0,0.560905,51.382,51.313
+IPUMS-PPR,Persons per Room,slow,ratio,2011,city,1.7735,,0,,,50.938,
+IPUMS-PPR,Persons per Room,slow,ratio,2011,excl,1.6535,,0,,,46.138,
+IPUMS-PPR,Persons per Room,slow,ratio,2011,gov,1.7517,1.7523,1,1.0,0.570676,50.067,50.092
+IPUMS-PPR,Persons per Room,slow,ratio,2012,city,1.7875,,0,,,51.501,
+IPUMS-PPR,Persons per Room,slow,ratio,2012,excl,1.6675,,0,,,46.701,
+IPUMS-PPR,Persons per Room,slow,ratio,2012,gov,1.7656,,0,,,50.626,
+IPUMS-PPR,Persons per Room,slow,ratio,2013,city,1.7887,,0,,,51.549,
+IPUMS-PPR,Persons per Room,slow,ratio,2013,excl,1.6687,1.6345,1,1.0,0.611819,46.749,45.379
+IPUMS-PPR,Persons per Room,slow,ratio,2013,gov,1.7667,1.7756,1,1.0,0.563185,50.67,51.025
+IPUMS-PPR,Persons per Room,slow,ratio,2014,city,1.7503,,0,,,50.013,
+IPUMS-PPR,Persons per Room,slow,ratio,2014,excl,1.6303,1.6614,1,1.0,0.601892,45.213,46.457
+IPUMS-PPR,Persons per Room,slow,ratio,2014,gov,1.7282,1.7243,1,1.0,0.579944,49.129,48.972
+IPUMS-PPR,Persons per Room,slow,ratio,2015,city,1.7564,,0,,,50.255,
+IPUMS-PPR,Persons per Room,slow,ratio,2015,excl,1.6364,1.659,1,1.0,0.602777,45.455,46.36
+IPUMS-PPR,Persons per Room,slow,ratio,2015,gov,1.7342,,0,,,49.367,
+IPUMS-PPR,Persons per Room,slow,ratio,2016,city,1.7439,,0,,,49.755,
+IPUMS-PPR,Persons per Room,slow,ratio,2016,excl,1.6239,,0,,,44.955,
+IPUMS-PPR,Persons per Room,slow,ratio,2016,gov,1.7216,1.6923,1,1.0,0.590928,48.862,47.69
+IPUMS-PPR,Persons per Room,slow,ratio,2017,city,1.7673,,0,,,50.693,
+IPUMS-PPR,Persons per Room,slow,ratio,2017,excl,1.6473,,0,,,45.893,
+IPUMS-PPR,Persons per Room,slow,ratio,2017,gov,1.7449,1.7948,1,1.0,0.557176,49.796,51.791
+IPUMS-PPR,Persons per Room,slow,ratio,2018,city,1.7766,1.7525,1,1.0,0.570622,51.065,50.099
+IPUMS-PPR,Persons per Room,slow,ratio,2018,excl,1.6566,,0,,,46.265,
+IPUMS-PPR,Persons per Room,slow,ratio,2018,gov,1.7541,1.7698,1,1.0,0.565047,50.164,50.791
+IPUMS-PPR,Persons per Room,slow,ratio,2019,city,1.7962,,0,,,51.85,
+IPUMS-PPR,Persons per Room,slow,ratio,2019,excl,1.6762,1.7313,1,1.0,0.577594,47.05,49.253
+IPUMS-PPR,Persons per Room,slow,ratio,2019,gov,1.7736,1.7996,1,1.0,0.555672,50.946,51.985
+IPUMS-PPR,Persons per Room,slow,ratio,2020,city,1.7726,,0,,,50.904,
+IPUMS-PPR,Persons per Room,slow,ratio,2020,excl,1.6526,,0,,,46.104,
+IPUMS-PPR,Persons per Room,slow,ratio,2020,gov,1.7499,1.8033,1,1.0,0.554531,49.994,52.133
+IPUMS-PPR,Persons per Room,slow,ratio,2021,city,1.7478,,0,,,49.912,
+IPUMS-PPR,Persons per Room,slow,ratio,2021,excl,1.6278,,0,,,45.112,
+IPUMS-PPR,Persons per Room,slow,ratio,2021,gov,1.7249,1.7512,1,1.0,0.571049,48.997,50.046
+IPUMS-PPR,Persons per Room,slow,ratio,2022,city,1.7227,,0,,,48.907,
+IPUMS-PPR,Persons per Room,slow,ratio,2022,excl,1.6027,1.5818,1,1.0,0.632207,44.107,43.27
+IPUMS-PPR,Persons per Room,slow,ratio,2022,gov,1.6997,,0,,,47.987,
+IPUMS-PPR,Persons per Room,slow,ratio,2023,city,1.7159,,0,,,48.638,
+IPUMS-PPR,Persons per Room,slow,ratio,2023,excl,1.5959,,0,,,43.838,
+IPUMS-PPR,Persons per Room,slow,ratio,2023,gov,1.6928,,0,,,47.714,
+IPUMS-PPR,Persons per Room,slow,ratio,2024,city,1.7025,,0,,,48.098,
+IPUMS-PPR,Persons per Room,slow,ratio,2024,excl,1.5825,,0,,,43.298,
+IPUMS-PPR,Persons per Room,slow,ratio,2024,gov,1.6792,,0,,,47.169,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2000,city,46.05,,0,,,40.125,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2000,excl,49.05,48.8807,1,48.880722,1.0,47.625,47.202
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2000,gov,46.5369,44.7162,1,44.716185,1.0,41.342,36.79
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2001,city,47.0204,47.4142,1,47.414203,1.0,42.551,43.536
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2001,excl,50.0204,49.8704,1,49.870424,1.0,50.051,49.676
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2001,gov,47.5097,,0,,,43.774,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2002,city,46.3805,,0,,,40.951,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2002,excl,49.3805,47.1911,1,47.191059,1.0,48.451,42.978
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2002,gov,46.8722,46.5281,1,46.528062,1.0,42.181,41.32
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2003,city,45.8619,47.1838,1,47.183819,1.0,39.655,42.96
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2003,excl,48.8619,,0,,,47.155,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2003,gov,46.356,46.0763,1,46.076274,1.0,40.89,40.191
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2004,city,44.5492,,0,,,36.373,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2004,excl,47.5492,,0,,,43.873,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2004,gov,45.0458,43.7484,1,43.748425,1.0,37.614,34.371
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2005,city,45.6229,47.2351,1,47.235054,1.0,39.057,43.088
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2005,excl,48.6229,,0,,,46.557,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2005,gov,46.1219,,0,,,40.305,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2006,city,44.8826,,0,,,37.206,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2006,excl,47.8826,,0,,,44.706,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2006,gov,45.384,45.5758,1,45.575811,1.0,38.46,38.94
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2007,city,44.1284,,0,,,35.321,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2007,excl,47.1284,49.141,1,49.140972,1.0,42.821,47.852
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2007,gov,44.6323,44.0212,1,44.021204,1.0,36.581,35.053
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2008,city,44.4907,,0,,,36.227,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2008,excl,47.4907,,0,,,43.727,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2008,gov,44.9971,45.8389,1,45.838931,1.0,37.493,39.597
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2009,city,43.4681,42.1295,1,42.129457,1.0,33.67,30.324
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2009,excl,46.4681,47.2967,1,47.296706,1.0,41.17,43.242
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2009,gov,43.977,44.1212,1,44.121184,1.0,34.942,35.303
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2010,city,44.3553,,0,,,35.888,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2010,excl,47.3553,,0,,,43.388,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2010,gov,44.8667,46.0981,1,46.098069,1.0,37.167,40.245
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2011,city,44.3577,,0,,,35.894,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2011,excl,47.3577,,0,,,43.394,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2011,gov,44.8715,42.2235,1,42.223516,1.0,37.179,30.559
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2012,city,44.0301,,0,,,35.075,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2012,excl,47.0301,46.332,1,46.332007,1.0,42.575,40.83
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2012,gov,44.5465,44.8615,1,44.861503,1.0,36.366,37.154
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2013,city,43.6574,,0,,,34.144,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2013,excl,46.6574,46.4606,1,46.460556,1.0,41.644,41.151
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2013,gov,44.1763,,0,,,35.441,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2014,city,43.0035,42.8275,1,42.827481,1.0,32.509,32.069
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2014,excl,46.0035,,0,,,40.009,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2014,gov,43.5249,44.0574,1,44.057443,1.0,33.812,35.144
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2015,city,41.9844,,0,,,29.961,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2015,excl,44.9844,,0,,,37.461,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2015,gov,42.5083,41.8571,1,41.857074,1.0,31.271,29.643
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2016,city,41.801,,0,,,29.503,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2016,excl,44.801,43.2367,1,43.236679,1.0,37.003,33.092
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2016,gov,42.3275,42.1882,1,42.188229,1.0,30.819,30.471
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2017,city,40.3417,,0,,,25.854,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2017,excl,43.3417,,0,,,33.354,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2017,gov,40.8708,,0,,,27.177,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2018,city,40.5279,,0,,,26.32,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2018,excl,43.5279,,0,,,33.82,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2018,gov,41.0595,,0,,,27.649,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2019,city,41.5326,40.0698,1,40.069836,1.0,28.831,25.175
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2019,excl,44.5326,,0,,,36.331,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2019,gov,42.0668,43.6152,1,43.615231,1.0,30.167,34.038
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2020,city,41.3153,,0,,,28.288,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2020,excl,44.3153,47.604,1,47.604035,1.0,35.788,44.01
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2020,gov,41.8521,42.2293,1,42.2293,1.0,29.63,30.573
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2021,city,41.0434,39.8105,1,39.810526,1.0,27.608,24.526
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2021,excl,44.0434,,0,,,35.108,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2021,gov,41.5828,43.3084,1,43.308358,1.0,28.957,33.271
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2022,city,39.6251,,0,,,24.063,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2022,excl,42.6251,,0,,,31.563,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2022,gov,40.1671,38.4727,1,38.472669,1.0,25.418,21.182
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2023,city,40.2445,,0,,,25.611,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2023,excl,43.2445,43.6707,1,43.670746,1.0,33.111,34.177
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2023,gov,40.7891,41.9626,1,41.962625,1.0,26.973,29.907
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2024,city,40.1127,,0,,,25.282,
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2024,excl,43.1127,41.0103,1,41.010263,1.0,32.782,27.526
+IPUMS-LFP,Labour Force Participation (15+),fast,%,2024,gov,40.66,,0,,,26.65,
+IPUMS-S60,Population Share 60+,cumulative,%,2000,city,6.2368,,0,,,23.538,
+IPUMS-S60,Population Share 60+,cumulative,%,2000,excl,6.6368,,0,,,25.76,
+IPUMS-S60,Population Share 60+,cumulative,%,2000,gov,6.3017,5.2192,1,5.219225,1.0,23.898,17.885
+IPUMS-S60,Population Share 60+,cumulative,%,2001,city,6.3496,6.4152,1,6.41515,1.0,24.165,24.529
+IPUMS-S60,Population Share 60+,cumulative,%,2001,excl,6.7496,,0,,,26.387,
+IPUMS-S60,Population Share 60+,cumulative,%,2001,gov,6.4149,,0,,,24.527,
+IPUMS-S60,Population Share 60+,cumulative,%,2002,city,6.4139,,0,,,24.522,
+IPUMS-S60,Population Share 60+,cumulative,%,2002,excl,6.8139,,0,,,26.744,
+IPUMS-S60,Population Share 60+,cumulative,%,2002,gov,6.4795,,0,,,24.886,
+IPUMS-S60,Population Share 60+,cumulative,%,2003,city,6.4904,6.4765,1,6.476522,1.0,24.947,24.87
+IPUMS-S60,Population Share 60+,cumulative,%,2003,excl,6.8904,,0,,,27.169,
+IPUMS-S60,Population Share 60+,cumulative,%,2003,gov,6.5563,,0,,,25.313,
+IPUMS-S60,Population Share 60+,cumulative,%,2004,city,6.6056,,0,,,25.587,
+IPUMS-S60,Population Share 60+,cumulative,%,2004,excl,7.0056,,0,,,27.809,
+IPUMS-S60,Population Share 60+,cumulative,%,2004,gov,6.6718,5.5845,1,5.584537,1.0,25.955,19.914
+IPUMS-S60,Population Share 60+,cumulative,%,2005,city,6.7554,5.7764,1,5.776393,1.0,26.419,20.98
+IPUMS-S60,Population Share 60+,cumulative,%,2005,excl,7.1554,,0,,,28.641,
+IPUMS-S60,Population Share 60+,cumulative,%,2005,gov,6.8219,7.3786,1,7.378642,1.0,26.789,29.881
+IPUMS-S60,Population Share 60+,cumulative,%,2006,city,6.8488,,0,,,26.938,
+IPUMS-S60,Population Share 60+,cumulative,%,2006,excl,7.2488,,0,,,29.16,
+IPUMS-S60,Population Share 60+,cumulative,%,2006,gov,6.9156,5.9776,1,5.9776,1.0,27.309,22.098
+IPUMS-S60,Population Share 60+,cumulative,%,2007,city,7.0307,,0,,,27.948,
+IPUMS-S60,Population Share 60+,cumulative,%,2007,excl,7.4307,,0,,,30.171,
+IPUMS-S60,Population Share 60+,cumulative,%,2007,gov,7.0979,,0,,,28.322,
+IPUMS-S60,Population Share 60+,cumulative,%,2008,city,7.1541,6.5296,1,6.529583,1.0,28.634,25.164
+IPUMS-S60,Population Share 60+,cumulative,%,2008,excl,7.5541,,0,,,30.856,
+IPUMS-S60,Population Share 60+,cumulative,%,2008,gov,7.2216,7.4389,1,7.438946,1.0,29.009,30.216
+IPUMS-S60,Population Share 60+,cumulative,%,2009,city,7.2075,,0,,,28.931,
+IPUMS-S60,Population Share 60+,cumulative,%,2009,excl,7.6075,,0,,,31.153,
+IPUMS-S60,Population Share 60+,cumulative,%,2009,gov,7.2754,,0,,,29.308,
+IPUMS-S60,Population Share 60+,cumulative,%,2010,city,7.3293,,0,,,29.607,
+IPUMS-S60,Population Share 60+,cumulative,%,2010,excl,7.7293,,0,,,31.829,
+IPUMS-S60,Population Share 60+,cumulative,%,2010,gov,7.3975,,0,,,29.986,
+IPUMS-S60,Population Share 60+,cumulative,%,2011,city,7.3597,,0,,,29.776,
+IPUMS-S60,Population Share 60+,cumulative,%,2011,excl,7.7597,,0,,,31.998,
+IPUMS-S60,Population Share 60+,cumulative,%,2011,gov,7.4282,,0,,,30.157,
+IPUMS-S60,Population Share 60+,cumulative,%,2012,city,7.4226,,0,,,30.126,
+IPUMS-S60,Population Share 60+,cumulative,%,2012,excl,7.8226,,0,,,32.348,
+IPUMS-S60,Population Share 60+,cumulative,%,2012,gov,7.4915,6.831,1,6.830976,1.0,30.508,26.839
+IPUMS-S60,Population Share 60+,cumulative,%,2013,city,7.5111,8.4154,1,8.415373,1.0,30.617,35.641
+IPUMS-S60,Population Share 60+,cumulative,%,2013,excl,7.9111,,0,,,32.839,
+IPUMS-S60,Population Share 60+,cumulative,%,2013,gov,7.5803,,0,,,31.002,
+IPUMS-S60,Population Share 60+,cumulative,%,2014,city,7.5688,,0,,,30.938,
+IPUMS-S60,Population Share 60+,cumulative,%,2014,excl,7.9688,,0,,,33.16,
+IPUMS-S60,Population Share 60+,cumulative,%,2014,gov,7.6384,,0,,,31.324,
+IPUMS-S60,Population Share 60+,cumulative,%,2015,city,7.6388,10.1776,1,10.177553,1.0,31.326,45.431
+IPUMS-S60,Population Share 60+,cumulative,%,2015,excl,8.0388,,0,,,33.549,
+IPUMS-S60,Population Share 60+,cumulative,%,2015,gov,7.7086,7.319,1,7.319029,1.0,31.715,29.55
+IPUMS-S60,Population Share 60+,cumulative,%,2016,city,7.7725,,0,,,32.069,
+IPUMS-S60,Population Share 60+,cumulative,%,2016,excl,8.1725,,0,,,34.292,
+IPUMS-S60,Population Share 60+,cumulative,%,2016,gov,7.8427,6.7271,1,6.727069,1.0,32.459,26.261
+IPUMS-S60,Population Share 60+,cumulative,%,2017,city,7.8648,,0,,,32.582,
+IPUMS-S60,Population Share 60+,cumulative,%,2017,excl,8.2648,,0,,,34.804,
+IPUMS-S60,Population Share 60+,cumulative,%,2017,gov,7.9353,7.6362,1,7.636229,1.0,32.974,31.312
+IPUMS-S60,Population Share 60+,cumulative,%,2018,city,7.9561,,0,,,33.089,
+IPUMS-S60,Population Share 60+,cumulative,%,2018,excl,8.3561,,0,,,35.312,
+IPUMS-S60,Population Share 60+,cumulative,%,2018,gov,8.027,8.4004,1,8.400357,1.0,33.483,35.558
+IPUMS-S60,Population Share 60+,cumulative,%,2019,city,8.043,,0,,,33.572,
+IPUMS-S60,Population Share 60+,cumulative,%,2019,excl,8.443,9.2826,1,9.282621,1.0,35.794,40.459
+IPUMS-S60,Population Share 60+,cumulative,%,2019,gov,8.1142,,0,,,33.968,
+IPUMS-S60,Population Share 60+,cumulative,%,2020,city,8.1947,,0,,,34.415,
+IPUMS-S60,Population Share 60+,cumulative,%,2020,excl,8.5947,,0,,,36.637,
+IPUMS-S60,Population Share 60+,cumulative,%,2020,gov,8.2663,,0,,,34.813,
+IPUMS-S60,Population Share 60+,cumulative,%,2021,city,8.2451,,0,,,34.695,
+IPUMS-S60,Population Share 60+,cumulative,%,2021,excl,8.6451,8.7998,1,8.799765,1.0,36.917,37.776
+IPUMS-S60,Population Share 60+,cumulative,%,2021,gov,8.3171,8.3173,1,8.317292,1.0,35.095,35.096
+IPUMS-S60,Population Share 60+,cumulative,%,2022,city,8.2996,,0,,,34.998,
+IPUMS-S60,Population Share 60+,cumulative,%,2022,excl,8.6996,,0,,,37.22,
+IPUMS-S60,Population Share 60+,cumulative,%,2022,gov,8.3719,,0,,,35.399,
+IPUMS-S60,Population Share 60+,cumulative,%,2023,city,8.4433,,0,,,35.796,
+IPUMS-S60,Population Share 60+,cumulative,%,2023,excl,8.8433,,0,,,38.018,
+IPUMS-S60,Population Share 60+,cumulative,%,2023,gov,8.5159,,0,,,36.199,
+IPUMS-S60,Population Share 60+,cumulative,%,2024,city,8.537,,0,,,36.317,
+IPUMS-S60,Population Share 60+,cumulative,%,2024,excl,8.937,,0,,,38.539,
+IPUMS-S60,Population Share 60+,cumulative,%,2024,gov,8.61,,0,,,36.722,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2000,city,26.6439,,0,,,28.859,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2000,excl,18.6439,,0,,,18.192,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2000,gov,25.3455,,0,,,27.127,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2001,city,27.5268,,0,,,30.036,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2001,excl,19.5268,,0,,,19.369,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2001,gov,26.222,25.624,1,25.623955,1.0,28.296,27.499
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2002,city,28.3138,,0,,,31.085,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2002,excl,20.3138,,0,,,20.418,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2002,gov,27.0025,,0,,,29.337,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2003,city,29.3083,,0,,,32.411,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2003,excl,21.3083,,0,,,21.744,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2003,gov,27.9906,,0,,,30.654,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2004,city,30.4936,,0,,,33.991,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2004,excl,22.4936,,0,,,23.325,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2004,gov,29.1693,29.2237,1,29.22369,1.0,32.226,32.298
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2005,city,31.5376,,0,,,35.383,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2005,excl,23.5376,,0,,,24.717,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2005,gov,30.2069,,0,,,33.609,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2006,city,32.7268,,0,,,36.969,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2006,excl,24.7268,,0,,,26.302,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2006,gov,31.3896,32.1639,1,32.163863,1.0,35.186,36.218
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2007,city,34.0361,,0,,,38.715,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2007,excl,26.0361,26.3368,1,26.336752,1.0,28.048,28.449
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2007,gov,32.6923,31.0068,1,31.006832,1.0,36.923,34.676
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2008,city,34.3642,,0,,,39.152,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2008,excl,26.3642,,0,,,28.486,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2008,gov,33.0138,32.8056,1,32.80564,1.0,37.352,37.074
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2009,city,35.5095,,0,,,40.679,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2009,excl,27.5095,,0,,,30.013,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2009,gov,34.1524,31.9648,1,31.964813,1.0,38.87,35.953
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2010,city,36.8581,,0,,,42.477,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2010,excl,28.8581,,0,,,31.811,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2010,gov,35.4944,35.7497,1,35.749734,1.0,40.659,41.0
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2011,city,37.9118,,0,,,43.882,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2011,excl,29.9118,,0,,,33.216,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2011,gov,36.5415,35.4014,1,35.401437,1.0,42.055,40.535
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2012,city,39.4463,,0,,,45.928,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2012,excl,31.4463,,0,,,35.262,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2012,gov,38.0692,37.4128,1,37.412833,1.0,44.092,43.217
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2013,city,41.4144,44.4477,1,44.447713,1.0,48.553,52.597
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2013,excl,33.4144,32.9854,1,32.985371,1.0,37.886,37.314
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2013,gov,40.0306,41.2597,1,41.259661,1.0,46.707,48.346
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2014,city,42.3773,,0,,,49.836,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2014,excl,34.3773,34.3904,1,34.390431,1.0,39.17,39.187
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2014,gov,40.9867,,0,,,47.982,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2015,city,43.3433,,0,,,51.124,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2015,excl,35.3433,,0,,,40.458,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2015,gov,41.946,,0,,,49.261,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2016,city,44.3057,,0,,,52.408,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2016,excl,36.3057,37.0008,1,37.000816,1.0,41.741,42.668
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2016,gov,42.9016,,0,,,50.535,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2017,city,45.7882,,0,,,54.384,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2017,excl,37.7882,,0,,,43.718,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2017,gov,44.3773,,0,,,52.503,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2018,city,46.7286,,0,,,55.638,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2018,excl,38.7286,38.0586,1,38.058572,1.0,44.971,44.078
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2018,gov,45.3108,43.1779,1,43.177874,1.0,53.748,50.904
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2019,city,47.6111,,0,,,56.815,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2019,excl,39.6111,,0,,,46.148,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2019,gov,46.1864,45.022,1,45.021965,1.0,54.915,53.363
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2020,city,49.1374,,0,,,58.85,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2020,excl,41.1374,,0,,,48.183,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2020,gov,47.7058,48.0068,1,48.006807,1.0,56.941,57.342
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2021,city,50.0492,,0,,,60.066,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2021,excl,42.0492,,0,,,49.399,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2021,gov,48.6107,,0,,,58.148,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2022,city,51.2304,,0,,,61.641,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2022,excl,43.2304,,0,,,50.974,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2022,gov,49.785,48.5543,1,48.55435,1.0,59.713,58.072
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2023,city,52.8135,,0,,,63.751,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2023,excl,44.8135,43.4661,1,43.466104,1.0,53.085,51.288
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2023,gov,51.3611,,0,,,61.815,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2024,city,53.8494,,0,,,65.133,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2024,excl,45.8494,,0,,,54.466,
+IPUMS-SEC,Secondary or Above (share),cumulative,%,2024,gov,52.39,52.6944,1,52.694359,1.0,63.187,63.592
+IPUMS-HHS,Household Size,slow,persons,2000,city,4.596,,0,,,95.404,
+IPUMS-HHS,Household Size,slow,persons,2000,excl,4.846,,0,,,95.154,
+IPUMS-HHS,Household Size,slow,persons,2000,gov,4.6348,,0,,,95.365,
+IPUMS-HHS,Household Size,slow,persons,2001,city,4.5472,,0,,,95.453,
+IPUMS-HHS,Household Size,slow,persons,2001,excl,4.7972,4.8345,1,1.0,0.206845,95.203,95.165
+IPUMS-HHS,Household Size,slow,persons,2001,gov,4.5862,,0,,,95.414,
+IPUMS-HHS,Household Size,slow,persons,2002,city,4.5562,,0,,,95.444,
+IPUMS-HHS,Household Size,slow,persons,2002,excl,4.8062,,0,,,95.194,
+IPUMS-HHS,Household Size,slow,persons,2002,gov,4.5954,4.4617,1,1.0,0.22413,95.405,95.538
+IPUMS-HHS,Household Size,slow,persons,2003,city,4.5802,,0,,,95.42,
+IPUMS-HHS,Household Size,slow,persons,2003,excl,4.8302,,0,,,95.17,
+IPUMS-HHS,Household Size,slow,persons,2003,gov,4.6196,4.5396,1,1.0,0.220284,95.38,95.46
+IPUMS-HHS,Household Size,slow,persons,2004,city,4.5401,,0,,,95.46,
+IPUMS-HHS,Household Size,slow,persons,2004,excl,4.7901,,0,,,95.21,
+IPUMS-HHS,Household Size,slow,persons,2004,gov,4.5797,,0,,,95.42,
+IPUMS-HHS,Household Size,slow,persons,2005,city,4.5328,4.5157,1,1.0,0.221449,95.467,95.484
+IPUMS-HHS,Household Size,slow,persons,2005,excl,4.7828,,0,,,95.217,
+IPUMS-HHS,Household Size,slow,persons,2005,gov,4.5726,4.544,1,1.0,0.22007,95.427,95.456
+IPUMS-HHS,Household Size,slow,persons,2006,city,4.4887,,0,,,95.511,
+IPUMS-HHS,Household Size,slow,persons,2006,excl,4.7387,,0,,,95.261,
+IPUMS-HHS,Household Size,slow,persons,2006,gov,4.5286,,0,,,95.471,
+IPUMS-HHS,Household Size,slow,persons,2007,city,4.4685,4.3732,1,1.0,0.228667,95.532,95.627
+IPUMS-HHS,Household Size,slow,persons,2007,excl,4.7185,,0,,,95.282,
+IPUMS-HHS,Household Size,slow,persons,2007,gov,4.5086,4.5423,1,1.0,0.220155,95.491,95.458
+IPUMS-HHS,Household Size,slow,persons,2008,city,4.4227,,0,,,95.577,
+IPUMS-HHS,Household Size,slow,persons,2008,excl,4.6727,,0,,,95.327,
+IPUMS-HHS,Household Size,slow,persons,2008,gov,4.463,4.5337,1,1.0,0.220568,95.537,95.466
+IPUMS-HHS,Household Size,slow,persons,2009,city,4.4349,,0,,,95.565,
+IPUMS-HHS,Household Size,slow,persons,2009,excl,4.6849,,0,,,95.315,
+IPUMS-HHS,Household Size,slow,persons,2009,gov,4.4754,4.5437,1,1.0,0.220083,95.525,95.456
+IPUMS-HHS,Household Size,slow,persons,2010,city,4.4184,,0,,,95.582,
+IPUMS-HHS,Household Size,slow,persons,2010,excl,4.6684,,0,,,95.332,
+IPUMS-HHS,Household Size,slow,persons,2010,gov,4.4591,,0,,,95.541,
+IPUMS-HHS,Household Size,slow,persons,2011,city,4.4646,,0,,,95.535,
+IPUMS-HHS,Household Size,slow,persons,2011,excl,4.7146,,0,,,95.285,
+IPUMS-HHS,Household Size,slow,persons,2011,gov,4.5056,4.4744,1,1.0,0.223495,95.494,95.526
+IPUMS-HHS,Household Size,slow,persons,2012,city,4.4661,,0,,,95.534,
+IPUMS-HHS,Household Size,slow,persons,2012,excl,4.7161,4.7151,1,1.0,0.212086,95.284,95.285
+IPUMS-HHS,Household Size,slow,persons,2012,gov,4.5072,4.6541,1,1.0,0.214866,95.493,95.346
+IPUMS-HHS,Household Size,slow,persons,2013,city,4.4521,4.4463,1,1.0,0.224907,95.548,95.554
+IPUMS-HHS,Household Size,slow,persons,2013,excl,4.7021,,0,,,95.298,
+IPUMS-HHS,Household Size,slow,persons,2013,gov,4.4934,4.6195,1,1.0,0.216474,95.507,95.38
+IPUMS-HHS,Household Size,slow,persons,2014,city,4.4483,,0,,,95.552,
+IPUMS-HHS,Household Size,slow,persons,2014,excl,4.6983,4.4524,1,1.0,0.224598,95.302,95.548
+IPUMS-HHS,Household Size,slow,persons,2014,gov,4.4898,4.5403,1,1.0,0.220252,95.51,95.46
+IPUMS-HHS,Household Size,slow,persons,2015,city,4.3953,,0,,,95.605,
+IPUMS-HHS,Household Size,slow,persons,2015,excl,4.6453,,0,,,95.355,
+IPUMS-HHS,Household Size,slow,persons,2015,gov,4.437,4.4313,1,1.0,0.225668,95.563,95.569
+IPUMS-HHS,Household Size,slow,persons,2016,city,4.416,4.46,1,1.0,0.224214,95.584,95.54
+IPUMS-HHS,Household Size,slow,persons,2016,excl,4.666,,0,,,95.334,
+IPUMS-HHS,Household Size,slow,persons,2016,gov,4.4579,,0,,,95.542,
+IPUMS-HHS,Household Size,slow,persons,2017,city,4.4162,,0,,,95.584,
+IPUMS-HHS,Household Size,slow,persons,2017,excl,4.6662,,0,,,95.334,
+IPUMS-HHS,Household Size,slow,persons,2017,gov,4.4583,4.4036,1,1.0,0.227085,95.542,95.596
+IPUMS-HHS,Household Size,slow,persons,2018,city,4.3408,4.2905,1,1.0,0.233075,95.659,95.71
+IPUMS-HHS,Household Size,slow,persons,2018,excl,4.5908,,0,,,95.409,
+IPUMS-HHS,Household Size,slow,persons,2018,gov,4.3831,4.4798,1,1.0,0.223226,95.617,95.52
+IPUMS-HHS,Household Size,slow,persons,2019,city,4.3031,,0,,,95.697,
+IPUMS-HHS,Household Size,slow,persons,2019,excl,4.5531,4.533,1,1.0,0.220605,95.447,95.467
+IPUMS-HHS,Household Size,slow,persons,2019,gov,4.3456,4.4142,1,1.0,0.226544,95.654,95.586
+IPUMS-HHS,Household Size,slow,persons,2020,city,4.331,,0,,,95.669,
+IPUMS-HHS,Household Size,slow,persons,2020,excl,4.581,,0,,,95.419,
+IPUMS-HHS,Household Size,slow,persons,2020,gov,4.3737,,0,,,95.626,
+IPUMS-HHS,Household Size,slow,persons,2021,city,4.3287,,0,,,95.671,
+IPUMS-HHS,Household Size,slow,persons,2021,excl,4.5787,,0,,,95.421,
+IPUMS-HHS,Household Size,slow,persons,2021,gov,4.3716,,0,,,95.628,
+IPUMS-HHS,Household Size,slow,persons,2022,city,4.3175,,0,,,95.683,
+IPUMS-HHS,Household Size,slow,persons,2022,excl,4.5675,,0,,,95.433,
+IPUMS-HHS,Household Size,slow,persons,2022,gov,4.3606,4.3494,1,1.0,0.229916,95.639,95.651
+IPUMS-HHS,Household Size,slow,persons,2023,city,4.3022,,0,,,95.698,
+IPUMS-HHS,Household Size,slow,persons,2023,excl,4.5522,,0,,,95.448,
+IPUMS-HHS,Household Size,slow,persons,2023,gov,4.3455,,0,,,95.654,
+IPUMS-HHS,Household Size,slow,persons,2024,city,4.2895,,0,,,95.711,
+IPUMS-HHS,Household Size,slow,persons,2024,excl,4.5395,,0,,,95.461,
+IPUMS-HHS,Household Size,slow,persons,2024,gov,4.333,,0,,,95.667,
+IPUMS-POP,Population,cumulative,count,2000,city,2972899.5496,,0,,,24.322,
+IPUMS-POP,Population,cumulative,count,2000,excl,2972899.5496,,0,,,24.322,
+IPUMS-POP,Population,cumulative,count,2000,gov,3820000.0,,0,,,45.5,
+IPUMS-POP,Population,cumulative,count,2001,city,3034784.0578,,0,,,25.87,
+IPUMS-POP,Population,cumulative,count,2001,excl,3034784.0578,,0,,,25.87,
+IPUMS-POP,Population,cumulative,count,2001,gov,3888660.0,,0,,,47.216,
+IPUMS-POP,Population,cumulative,count,2002,city,3106559.414,,0,,,27.664,
+IPUMS-POP,Population,cumulative,count,2002,excl,3106559.414,3199031.1133,1,3199031.113314,1.0,27.664,29.976
+IPUMS-POP,Population,cumulative,count,2002,gov,3958572.78,4032947.4647,1,4032947.464711,1.0,48.964,50.824
+IPUMS-POP,Population,cumulative,count,2003,city,3175931.7315,,0,,,29.398,
+IPUMS-POP,Population,cumulative,count,2003,excl,3175931.7315,3190620.9684,1,3190620.968428,1.0,29.398,29.766
+IPUMS-POP,Population,cumulative,count,2003,gov,4029761.6051,,0,,,50.744,
+IPUMS-POP,Population,cumulative,count,2004,city,3252498.1523,,0,,,31.312,
+IPUMS-POP,Population,cumulative,count,2004,excl,3252498.1523,,0,,,31.312,
+IPUMS-POP,Population,cumulative,count,2004,gov,4102250.1813,4075794.7516,1,4075794.751571,1.0,52.556,51.895
+IPUMS-POP,Population,cumulative,count,2005,city,3310321.9954,,0,,,32.758,
+IPUMS-POP,Population,cumulative,count,2005,excl,3310321.9954,,0,,,32.758,
+IPUMS-POP,Population,cumulative,count,2005,gov,4176062.6638,4209166.7647,1,4209166.764728,1.0,54.402,55.229
+IPUMS-POP,Population,cumulative,count,2006,city,3379273.7757,,0,,,34.482,
+IPUMS-POP,Population,cumulative,count,2006,excl,3379273.7757,,0,,,34.482,
+IPUMS-POP,Population,cumulative,count,2006,gov,4251223.6657,,0,,,56.281,
+IPUMS-POP,Population,cumulative,count,2007,city,3436993.1402,,0,,,35.925,
+IPUMS-POP,Population,cumulative,count,2007,excl,3436993.1402,,0,,,35.925,
+IPUMS-POP,Population,cumulative,count,2007,gov,4327758.2672,4325854.2504,1,4325854.250354,1.0,58.194,58.146
+IPUMS-POP,Population,cumulative,count,2008,city,3493868.2736,3499012.0099,1,3499012.00988,1.0,37.347,37.475
+IPUMS-POP,Population,cumulative,count,2008,excl,3493868.2736,,0,,,37.347,
+IPUMS-POP,Population,cumulative,count,2008,gov,4405692.0243,4439341.5419,1,4439341.541919,1.0,60.142,60.984
+IPUMS-POP,Population,cumulative,count,2009,city,3564680.6431,,0,,,39.117,
+IPUMS-POP,Population,cumulative,count,2009,excl,3564680.6431,,0,,,39.117,
+IPUMS-POP,Population,cumulative,count,2009,gov,4485050.9782,,0,,,62.126,
+IPUMS-POP,Population,cumulative,count,2010,city,3629651.7897,,0,,,40.741,
+IPUMS-POP,Population,cumulative,count,2010,excl,3629651.7897,,0,,,40.741,
+IPUMS-POP,Population,cumulative,count,2010,gov,4565861.6647,4565873.0686,1,4565873.068595,1.0,64.147,64.147
+IPUMS-POP,Population,cumulative,count,2011,city,3695522.6025,,0,,,42.388,
+IPUMS-POP,Population,cumulative,count,2011,excl,3695522.6025,3712407.8771,1,3712407.877069,1.0,42.388,42.81
+IPUMS-POP,Population,cumulative,count,2011,gov,4648151.1237,4586517.8101,1,4586517.810139,1.0,66.204,64.663
+IPUMS-POP,Population,cumulative,count,2012,city,3754576.1601,,0,,,43.864,
+IPUMS-POP,Population,cumulative,count,2012,excl,3754576.1601,,0,,,43.864,
+IPUMS-POP,Population,cumulative,count,2012,gov,4731946.9092,4699176.0417,1,4699176.041728,1.0,68.299,67.479
+IPUMS-POP,Population,cumulative,count,2013,city,3822063.0845,,0,,,45.552,
+IPUMS-POP,Population,cumulative,count,2013,excl,3822063.0845,,0,,,45.552,
+IPUMS-POP,Population,cumulative,count,2013,gov,4817277.099,,0,,,70.432,
+IPUMS-POP,Population,cumulative,count,2014,city,3881576.1794,,0,,,47.039,
+IPUMS-POP,Population,cumulative,count,2014,excl,3881576.1794,,0,,,47.039,
+IPUMS-POP,Population,cumulative,count,2014,gov,4904170.3051,,0,,,72.604,
+IPUMS-POP,Population,cumulative,count,2015,city,3939074.4391,3987335.819,1,3987335.818967,1.0,48.477,49.683
+IPUMS-POP,Population,cumulative,count,2015,excl,3939074.4391,,0,,,48.477,
+IPUMS-POP,Population,cumulative,count,2015,gov,4992655.6841,4988765.033,1,4988765.032983,1.0,74.816,74.719
+IPUMS-POP,Population,cumulative,count,2016,city,4004947.3094,,0,,,50.124,
+IPUMS-POP,Population,cumulative,count,2016,excl,4004947.3094,,0,,,50.124,
+IPUMS-POP,Population,cumulative,count,2016,gov,5082762.9478,5020751.6616,1,5020751.661582,1.0,77.069,75.519
+IPUMS-POP,Population,cumulative,count,2017,city,4068238.0138,,0,,,51.706,
+IPUMS-POP,Population,cumulative,count,2017,excl,4068238.0138,4082916.4628,1,4082916.462785,1.0,51.706,52.073
+IPUMS-POP,Population,cumulative,count,2017,gov,5174522.3735,5225593.4341,1,5225593.434109,1.0,79.363,80.64
+IPUMS-POP,Population,cumulative,count,2018,city,4115401.4226,,0,,,52.885,
+IPUMS-POP,Population,cumulative,count,2018,excl,4115401.4226,,0,,,52.885,
+IPUMS-POP,Population,cumulative,count,2018,gov,5267964.816,5254172.3587,1,5254172.358748,1.0,81.699,81.354
+IPUMS-POP,Population,cumulative,count,2019,city,4185433.8674,,0,,,54.636,
+IPUMS-POP,Population,cumulative,count,2019,excl,4185433.8674,,0,,,54.636,
+IPUMS-POP,Population,cumulative,count,2019,gov,5363121.718,5307269.6079,1,5307269.607899,1.0,84.078,82.682
+IPUMS-POP,Population,cumulative,count,2020,city,4243886.8538,,0,,,56.097,
+IPUMS-POP,Population,cumulative,count,2020,excl,4243886.8538,,0,,,56.097,
+IPUMS-POP,Population,cumulative,count,2020,gov,5460025.1218,5416586.9669,1,5416586.966871,1.0,86.501,85.415
+IPUMS-POP,Population,cumulative,count,2021,city,4302494.0592,4300685.0353,1,4300685.035266,1.0,57.562,57.517
+IPUMS-POP,Population,cumulative,count,2021,excl,4302494.0592,,0,,,57.562,
+IPUMS-POP,Population,cumulative,count,2021,gov,5558707.6811,,0,,,88.968,
+IPUMS-POP,Population,cumulative,count,2022,city,4359706.0402,,0,,,58.993,
+IPUMS-POP,Population,cumulative,count,2022,excl,4359706.0402,,0,,,58.993,
+IPUMS-POP,Population,cumulative,count,2022,gov,5659202.673,5667074.2396,1,5667074.239606,1.0,91.48,91.677
+IPUMS-POP,Population,cumulative,count,2023,city,4417895.9694,,0,,,60.447,
+IPUMS-POP,Population,cumulative,count,2023,excl,4417895.9694,4445493.7644,1,4445493.764431,1.0,60.447,61.137
+IPUMS-POP,Population,cumulative,count,2023,gov,5761544.0099,5719001.45,1,5719001.450013,1.0,94.039,92.975
+IPUMS-POP,Population,cumulative,count,2024,city,4472363.4951,,0,,,61.809,
+IPUMS-POP,Population,cumulative,count,2024,excl,4472363.4951,,0,,,61.809,
+IPUMS-POP,Population,cumulative,count,2024,gov,5865766.252,,0,,,96.644,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2000,city,32.0287,,0,,,67.971,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2000,excl,29.0287,,0,,,70.971,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2000,gov,31.5418,31.9572,1,31.957186,1.0,68.458,68.043
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2001,city,31.9185,,0,,,68.082,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2001,excl,28.9185,,0,,,71.082,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2001,gov,31.4291,,0,,,68.571,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2002,city,31.7119,,0,,,68.288,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2002,excl,28.7119,,0,,,71.288,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2002,gov,31.2202,,0,,,68.78,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2003,city,31.7201,,0,,,68.28,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2003,excl,28.7201,,0,,,71.28,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2003,gov,31.2259,30.0813,1,30.081287,1.0,68.774,69.919
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2004,city,31.7091,,0,,,68.291,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2004,excl,28.7091,,0,,,71.291,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2004,gov,31.2126,,0,,,68.787,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2005,city,31.8783,,0,,,68.122,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2005,excl,28.8783,28.6972,1,28.697238,1.0,71.122,71.303
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2005,gov,31.3792,,0,,,68.621,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2006,city,31.9283,,0,,,68.072,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2006,excl,28.9283,,0,,,71.072,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2006,gov,31.4268,,0,,,68.573,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2007,city,32.055,,0,,,67.945,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2007,excl,29.055,29.3458,1,29.345834,1.0,70.945,70.654
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2007,gov,31.551,,0,,,68.449,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2008,city,32.112,,0,,,67.888,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2008,excl,29.112,,0,,,70.888,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2008,gov,31.6056,,0,,,68.394,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2009,city,32.3174,,0,,,67.683,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2009,excl,29.3174,,0,,,70.683,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2009,gov,31.8085,,0,,,68.191,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2010,city,32.2029,,0,,,67.797,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2010,excl,29.2029,,0,,,70.797,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2010,gov,31.6916,,0,,,68.308,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2011,city,32.2566,,0,,,67.743,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2011,excl,29.2566,,0,,,70.743,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2011,gov,31.7427,,0,,,68.257,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2012,city,32.2393,,0,,,67.761,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2012,excl,29.2393,,0,,,70.761,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2012,gov,31.7229,,0,,,68.277,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2013,city,32.4914,,0,,,67.509,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2013,excl,29.4914,,0,,,70.509,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2013,gov,31.9724,,0,,,68.028,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2014,city,32.6662,,0,,,67.334,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2014,excl,29.6662,,0,,,70.334,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2014,gov,32.1447,30.7021,1,30.702147,1.0,67.855,69.298
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2015,city,32.6012,,0,,,67.399,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2015,excl,29.6012,,0,,,70.399,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2015,gov,32.0772,33.619,1,33.618962,1.0,67.923,66.381
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2016,city,32.5905,,0,,,67.409,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2016,excl,29.5905,,0,,,70.409,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2016,gov,32.064,,0,,,67.936,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2017,city,32.4786,,0,,,67.521,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2017,excl,29.4786,,0,,,70.521,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2017,gov,31.9495,31.7437,1,31.743668,1.0,68.051,68.256
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2018,city,32.5417,,0,,,67.458,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2018,excl,29.5417,,0,,,70.458,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2018,gov,32.0101,32.4969,1,32.496944,1.0,67.99,67.503
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2019,city,32.4075,,0,,,67.593,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2019,excl,29.4075,,0,,,70.593,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2019,gov,31.8733,31.3137,1,31.313693,1.0,68.127,68.686
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2020,city,32.4397,,0,,,67.56,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2020,excl,29.4397,,0,,,70.56,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2020,gov,31.9029,,0,,,68.097,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2021,city,32.3704,,0,,,67.63,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2021,excl,29.3704,,0,,,70.63,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2021,gov,31.8309,,0,,,68.169,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2022,city,32.4693,,0,,,67.531,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2022,excl,29.4693,,0,,,70.531,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2022,gov,31.9273,33.5032,1,33.503192,1.0,68.073,66.497
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2023,city,32.5516,,0,,,67.448,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2023,excl,29.5516,31.1794,1,31.179401,1.0,70.448,68.821
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2023,gov,32.0069,33.5182,1,33.518223,1.0,67.993,66.482
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2024,city,32.6779,,0,,,67.322,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2024,excl,29.6779,,0,,,70.322,
+CPI-UGL-2.2,Days to Start a Business,institutional,days,2024,gov,32.1306,,0,,,67.869,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2000,city,0.55,,0,,,54.997,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2000,excl,0.5,,0,,,49.997,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2000,gov,0.5419,,0,,,54.186,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2001,city,0.5494,,0,,,54.944,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2001,excl,0.4994,,0,,,49.944,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2001,gov,0.5413,,0,,,54.129,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2002,city,0.5482,,0,,,54.819,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2002,excl,0.4982,,0,,,49.819,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2002,gov,0.54,,0,,,53.999,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2003,city,0.5487,,0,,,54.867,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2003,excl,0.4987,,0,,,49.867,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2003,gov,0.5404,,0,,,54.044,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2004,city,0.5433,,0,,,54.335,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2004,excl,0.4933,,0,,,49.335,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2004,gov,0.5351,,0,,,53.507,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2005,city,0.5434,,0,,,54.342,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2005,excl,0.4934,,0,,,49.342,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2005,gov,0.5351,,0,,,53.51,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2006,city,0.5458,,0,,,54.577,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2006,excl,0.4958,,0,,,49.577,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2006,gov,0.5374,,0,,,53.741,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2007,city,0.5464,,0,,,54.643,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2007,excl,0.4964,,0,,,49.643,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2007,gov,0.538,,0,,,53.803,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2008,city,0.5504,,0,,,55.045,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2008,excl,0.5004,,0,,,50.045,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2008,gov,0.542,,0,,,54.201,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2009,city,0.547,,0,,,54.697,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2009,excl,0.497,0.2784,1,0.278352,1.0,49.697,27.835
+CPI-UGL-1.2,Access to Public Information,institutional,index,2009,gov,0.5385,0.6218,1,0.621754,1.0,53.849,62.175
+CPI-UGL-1.2,Access to Public Information,institutional,index,2010,city,0.544,,0,,,54.397,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2010,excl,0.494,,0,,,49.397,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2010,gov,0.5354,,0,,,53.544,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2011,city,0.5473,,0,,,54.734,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2011,excl,0.4973,,0,,,49.734,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2011,gov,0.5388,,0,,,53.878,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2012,city,0.5453,,0,,,54.528,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2012,excl,0.4953,,0,,,49.528,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2012,gov,0.5367,0.1185,1,0.118476,1.0,53.667,11.848
+CPI-UGL-1.2,Access to Public Information,institutional,index,2013,city,0.545,,0,,,54.503,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2013,excl,0.495,,0,,,49.503,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2013,gov,0.5364,,0,,,53.638,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2014,city,0.544,0.5799,1,0.579893,1.0,54.396,57.989
+CPI-UGL-1.2,Access to Public Information,institutional,index,2014,excl,0.494,,0,,,49.396,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2014,gov,0.5353,,0,,,53.527,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2015,city,0.5454,,0,,,54.541,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2015,excl,0.4954,,0,,,49.541,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2015,gov,0.5367,,0,,,53.667,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2016,city,0.5484,,0,,,54.844,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2016,excl,0.4984,,0,,,49.844,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2016,gov,0.5397,,0,,,53.966,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2017,city,0.5436,,0,,,54.36,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2017,excl,0.4936,,0,,,49.36,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2017,gov,0.5348,0.7283,1,0.728331,1.0,53.478,72.833
+CPI-UGL-1.2,Access to Public Information,institutional,index,2018,city,0.5458,,0,,,54.582,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2018,excl,0.4958,,0,,,49.582,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2018,gov,0.537,0.4422,1,0.442215,1.0,53.696,44.222
+CPI-UGL-1.2,Access to Public Information,institutional,index,2019,city,0.5472,,0,,,54.72,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2019,excl,0.4972,,0,,,49.72,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2019,gov,0.5383,,0,,,53.83,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2020,city,0.5396,,0,,,53.956,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2020,excl,0.4896,,0,,,48.956,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2020,gov,0.5306,,0,,,53.062,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2021,city,0.5388,,0,,,53.882,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2021,excl,0.4888,0.5012,1,0.501181,1.0,48.882,50.118
+CPI-UGL-1.2,Access to Public Information,institutional,index,2021,gov,0.5298,,0,,,52.983,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2022,city,0.5396,,0,,,53.96,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2022,excl,0.4896,,0,,,48.96,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2022,gov,0.5306,,0,,,53.057,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2023,city,0.5353,,0,,,53.525,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2023,excl,0.4853,,0,,,48.525,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2023,gov,0.5262,,0,,,52.617,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2024,city,0.5366,,0,,,53.66,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2024,excl,0.4866,,0,,,48.66,
+CPI-UGL-1.2,Access to Public Information,institutional,index,2024,gov,0.5275,,0,,,52.748,

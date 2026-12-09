@@ -1,0 +1,19 @@
+"Table 12(b). Paired per-repetition differences (points, Monte Carlo standard error)",,,,
+"Negative favours the second arm named, as in the paper. The matched per-value column is the difference of the like-for-like means and does not move. The M4A - M3 composite difference changes sign in scenario D.",,,,
+,,,,
+Scenario,Contrast,Old,New,Status
+A,"M4A - M3, composite",-0.443 (0.040),-0.041 (0.032),MOVES
+A,"M4A - M3, per value (matched)",0.732 (0.042),-0.732 (0.042),SIGN FLIPS
+A,"M4A - M4B, composite",0.005 (0.008),0.002 (0.008),MOVES
+B,"M4A - M3, composite",-1.047 (0.045),-0.676 (0.040),MOVES
+B,"M4A - M3, per value (matched)",0.039 (0.033),-0.039 (0.033),SIGN FLIPS
+B,"M4A - M4B, composite",-0.040 (0.007),-0.046 (0.007),MOVES
+C,"M4A - M3, composite",-0.687 (0.041),-0.392 (0.035),MOVES
+C,"M4A - M3, per value (matched)",0.466 (0.041),-0.466 (0.041),SIGN FLIPS
+C,"M4A - M4B, composite",0.002 (0.008),0.002 (0.008),UNCHANGED
+D,"M4A - M3, composite",-0.265 (0.042),0.199 (0.033),SIGN FLIPS
+D,"M4A - M3, per value (matched)",0.519 (0.032),-0.519 (0.032),SIGN FLIPS
+D,"M4A - M4B, composite",-0.056 (0.007),-0.057 (0.007),MOVES
+E,"M4A - M3, composite",-1.323 (0.083),-1.114 (0.079),MOVES
+E,"M4A - M3, per value (matched)",0.830 (0.100),-0.830 (0.100),SIGN FLIPS
+E,"M4A - M4B, composite",0.040 (0.028),0.040 (0.028),UNCHANGED

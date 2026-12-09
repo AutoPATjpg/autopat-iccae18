@@ -1,0 +1,8 @@
+"Table 13. Composite-index error at three omission levels, averaged over A to D",,,,,,,,,
+"Rerun on both generators at the archived multipliers (1.0, 4.96824, 3.5233, 2.34887). The rebuild reproduces the printed table exactly on the old generator for the M4A column (1.316, 1.224, 1.189, 1.173) and the M3 column (1.926, 1.239, 1.275, 1.387), and reproduces the printed coverage (87, 73, 82, 86 percent), so the sweep is validated. The Mfixed column as printed (1.371 to 1.429, almost flat across levels) is not reproduced by either fixed-arm definition in the archive; the Mfixed new column here is the fixed order with institutional cells from the city series, which matches the printed 1.429 at the published level (1.436) but not at the three levels. Treat the Mfixed column as still open.",,,,,,,,,
+,,,,,,,,,
+Omission level,Realised,M4A old,M4A new,M3 old,M3 new,Mfixed old,Mfixed new,Coverage,Status
+20%,20.0%,1.224,0.911,1.239,0.611,1.371,0.578,73%,MOVES
+40%,40.0%,1.189,0.977,1.275,0.637,1.374,0.592,82%,MOVES
+60%,60.0%,1.173,1.033,1.387,0.714,1.372,0.588,86%,MOVES
+Published design,83.0%,1.316,1.264,1.926,1.492,1.429,0.764,87%,MOVES

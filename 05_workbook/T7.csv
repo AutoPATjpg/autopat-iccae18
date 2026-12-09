@@ -1,0 +1,9 @@
+"Table 7. Four arms on one paired draw, scenario A",,,,,,,,
+"Old values are the printed table. New values use the paper's own definitions: the adaptive arms are M4A itself and M4A with the nearest-value fill, which reproduce the printed 1.327 and 1.330 exactly on the old code; the fixed arms are recomputed with institutional cells taken from the city series, the definition the printed 1.466 and 12.63 come from, which reproduces them to within 0.01 (1.476 and 12.666). Coverage of the fixed arm with abstention is 88.2% against the printed 88.5%. Standard errors on the new composites, all four arms under the assembly definition: 0.023 (adaptive with abstention), 0.015 (adaptive without), 0.020 (fixed with), 0.015 (fixed without). The city-series alternative gives fixed 0.886 and 1.201, adaptive 0.896 and 1.269; the adaptive-versus-fixed gap is 0.214 (0.016) under the assembly and 0.068 (0.010) under the city series. Definition run on the OLD generator, same definition: fixed arms 1.476 and 1.257 at 98.4% and 88.1% coverage, against the printed 1.466, 1.245 and 88.5%, so the printed fixed-arm figures came from a run of this same definition whose script is not in the archive. The caption must state the definition; see the marked-up prose, section 1.10. All four arms are now rerun under the assembly definition, which the caption names, with the city-series alternative stated with its cost.",,,,,,,,
+,,,,,,,,
+Arm,Composite old,Composite new,Change,Coverage old,Coverage new,Institutional old,Institutional new,Status
+"adaptive, abstention on (M4A)",1.327,1.269,-0.058,87.2%,87.2%,no value,no value,MOVES
+"adaptive, abstention off",1.33,0.825,-0.505,100%,100%,10.01,1.348,MOVES
+"fixed, abstention on",1.245,1.055,-0.19,88.5%,91.4%,no value,no value,MOVES
+"fixed, abstention off",1.466,0.824,-0.642,98.4%,100%,12.63,1.186,MOVES
+reference: fixed hierarchy (M3),1.771,1.311,-0.46,96.9%,96.9%,12.63,1.764,MOVES

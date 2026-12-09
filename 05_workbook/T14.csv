@@ -1,0 +1,14 @@
+Table 14. The composite error split into construction and estimation (points),,,,,,,,
+"Old values are the printed table; new values come from the same decomposition rerun on the variant A generator. The M3 row moves in both parts; the M4A row moves mainly in construction, because M4A reports no institutional cell.",,,,,,,,
+,,,,,,,,
+Scenario,Arm,Total old,Total new,Estimation old,Estimation new,Construction old,Construction new,Status
+A,M3,1.771 (0.036),1.311 (0.027),1.160 (0.035),0.777 (0.026),0.611 (0.019),0.534 (0.018),MOVES
+A,M4A,1.327 (0.024),1.269 (0.023),0.099 (0.021),0.095 (0.021),1.228 (0.014),1.174 (0.012),MOVES
+B,M3,2.097 (0.042),1.672 (0.037),1.477 (0.042),1.126 (0.036),0.620 (0.020),0.547 (0.020),MOVES
+B,M4A,1.051 (0.019),0.997 (0.018),0.310 (0.018),0.323 (0.018),0.741 (0.013),0.674 (0.011),MOVES
+C,M3,2.030 (0.038),1.695 (0.030),1.457 (0.039),1.195 (0.031),0.573 (0.018),0.500 (0.017),MOVES
+C,M4A,1.344 (0.022),1.303 (0.021),0.147 (0.021),0.156 (0.020),1.197 (0.013),1.147 (0.011),MOVES
+D,M3,1.807 (0.037),1.289 (0.027),1.216 (0.037),0.781 (0.026),0.591 (0.018),0.508 (0.017),MOVES
+D,M4A,1.542 (0.024),1.488 (0.023),0.309 (0.020),0.312 (0.020),1.232 (0.014),1.175 (0.012),MOVES
+E,M3,3.540 (0.076),3.317 (0.072),0.773 (0.059),0.565 (0.048),2.767 (0.069),2.753 (0.069),MOVES
+E,M4A,2.217 (0.040),2.203 (0.040),0.037 (0.032),0.037 (0.032),2.179 (0.041),2.166 (0.040),MOVES
